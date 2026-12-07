@@ -1,0 +1,78 @@
+BAS-META: Knowledge
+DP: Development Plan
+
+=== PAGE ===
+
+Development Plan: Tool for organizing the development of applications
+• What is a development plan:
+• Detailed information/documentation of what you are doing, with what , how,
+when, where you are at, and how you will know you succeeded, or why not.
+• Never have to take a step back, get lost in iteration, get stuck in integrator hell
+• Why development plan:
+• We don’t guess
+• Difference between hobby and professional
+• Need stakeholder info or buy-in
+• Etc.
+
+=== PAGE ===
+
+Development Plan: Contains the following at a minimum
+• Framework
+• “The Rules”
+• Method(s)
+• Task Order
+• Workflow (Project and for each task)
+• Documentation
+• Naming conventions, System maps, Deployment maps, HMI, etc.
+• UI
+• Deliverables
+• Currencies (Data – Metrics – Currencies) (Support your work and the
+acceptance test)
+• Acceptance test (what is the acceptance test)
+
+=== PAGE ===
+
+Development Plan: Principles
+Always guided by:Supporting Concepts:
+• Industrial application• Visualization
+• Scalability• Tier 1-3 documentation priorities
+• Transportability• Template library
+• Interconnectivity
+• Three pillars of sustainability
+
+=== PAGE ===
+
+Development Plan: Example of process of creation
+• Framework:
+• Systems Approach
+• 8 steps
+• Method:
+• IPO
+• System Map
+• CodeSys – PAC
+• Task order/Workflow:
+• Create system map (tag table, DSD, wiring, etc.)
+• Establish connection between PAC and system
+• Basic functionality – actuate cylinder by cylinder
+• System functionality
+• Reset system
+• Clamp workpiece
+• Operation
+• Reset system
+• Documentation: System map, pressure settings for cylinders, HMI overview and operation
+• UI: Codesys V.1 SP3, Codesys HMI (With sketches, wire diagrams, etc.)
+• Deliverables: List of performance currencies, documentation, etc.
+• Currencies: operation time, products per minute, size of processable mtrls, etc.
+• Acceptance Test:
+• Virtual actuation through HMI
+• Physical operation - 4 complete cycles no actual cutting operation
+• Highlight clamping of mtrl, mtrl in right position, operation of saw possible, cut-off removal, unclamping operation, feeding new mtrl
+
+=== PAGE ===
+
+Useful Sources:
+• Draw IO
+• www.diagrams.net
+• CAD
+• Fusion 360
+• Shapr3D

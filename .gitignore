@@ -1,0 +1,6 @@
+node_modules/
+video/frames/
+video/tmp/
+tools/node_modules/
+*.log
+.DS_Store

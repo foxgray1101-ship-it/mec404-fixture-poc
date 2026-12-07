@@ -1,0 +1,21 @@
+item,qty,spec,notes,plain_use
+Base plate,1,6061-T6 300x200x12 mm or 18 mm MDF + steel wear plate,5x3 grid M6 on 50 mm pitch,the big flat plate everything bolts to
+Dowel pin,2,Ø8 h6 x 30 mm,datum pair on 200 mm baseline; modules ream H7 to match,two hard pins that set the same spot every time
+Thumbscrew,4,M6 knurled head,2 per module; changeover target <= 30 s,finger screws — change a module fast, no tools
+Cam clamp,2,over-centre 250 N,one per fixturing module; soft pad on contact,the lever clamp that holds the part down
+Wood channel,3,18 mm MDF glued + screwed; 59 mm internal width,UHMW tape on faces; open bottom for dust,the slot that stops the board turning
+Sacrificial backing block,10,6 mm MDF or ply,under exit face (Challenge 1); replace every 10 parts,soft block under the exit — stops torn wood; use it up
+Bushing plate,1,6 mm hardened plate,Ø6/8/10 slip bushings; length >= 1.5x drill Ø,hard plate that holds the drill guides
+Drill bushing,3,Ø6/8/10 H7 bore OD 12 h6,slip-renewable; swap in 30 s,the guide the drill slides through
+End stop,1,0-80 mm adjustable hardened face,sets hole position from end face,the wall that sets the distance
+ABS cradle insert,1,half-round 48.3 mm +0.1 clearance,PLA print or routed hardwood; holds 180 deg,the half-round seat for the pipe
+Kerf slot insert,1,aluminium 3 mm x 8 mm deep,only blade path; fixes the cut plane to the cradle,the groove the saw blade must follow
+Exit witness block,1,HDPE sacrificial,melt smear on it = feed rate too high,block behind the cut — melt shows the feed was too fast
+Pressure plate,1,4 mm polycarbonate,clearance holes for bushings; clamps around, not on, the hole,clear cover that holds thin sheet flat
+Gap stop shim,2,0.5 mm,under clamp screws; prevents dishing the 1 mm sheet,tiny shim so nobody over-tightens
+Spring plunger,2,light,pushes sheet into the corner fences for repeatable registration,pushes the sheet into the corner every time
+Edge fences,2,ground 90 deg corner,locates X and Y of the 59x59 sheet,the corner the sheet sits in
+Deburr block,1,45 deg hardened,same height as fixture; deburr without re-chucking,rubs the sharp edge off at the same height
+Roller stand,1,adjustable 0-900 mm,supports the offcut half in Challenge 2,holds the far end of the pipe
+Lego/automation kit,1,lab conveyor + Lego mechanisms + press actuators,8 nests; PLC with part-present sensors,the car parts and the line that builds it
+PLC + sensors,1,lab trainer; 8 inputs 9 outputs,inputs: start, e-stop, home prox, 6 part-present, pass prox,the brain and the eyes of the line

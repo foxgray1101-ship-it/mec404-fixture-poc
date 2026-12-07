@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Acceptance Test — procedure, criteria, record sheet</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' class='x' fill='%231b1f24'/%3E%3Cpath d='M8 22V10h10M8 16h8' stroke='%23c4571c' stroke-width='2.5' fill='none'/%3E%3C/svg%3E" />
+<link rel="stylesheet" href="../assets/site.css" />
+</head>
+<body>
+<header class="bar">
+  <a class="brand" href="../index.html">MEC 404 · FIXTURES &amp; WORKFLOW</a>
+  <nav>
+    <a href="../index.html">Start</a>
+    <a href="./SIX-DIVISIONS.html">Six divisions</a>
+    <a href="./POC_DESIGN.html">Design</a>
+    <a href="./ACCEPTANCE_TEST.html">Test</a>
+    <a href="./ASSEMBLY_FLOW.html">Line</a>
+    <a href="../video/out/fixture-poc.mp4">Video</a>
+  </nav>
+</header>
+<main>
+<h1>Acceptance Test — procedure, criteria, record sheet</h1>
+<p><strong>Purpose:</strong> prove the fixture repeats, not that one part came out well. One good part is an anecdote; ten parts with a recorded range is capability. Run the whole sheet before filming — the video should show the <em>result</em>, not the experiment.</p>
+<h3>In plain words</h3>
+<ul>
+<li>One good part proves nothing. Ten parts show the truth.</li>
+<li>Clean the seat first. Dirt makes a good fixture look bad.</li>
+<li>Write the numbers down as you go. Do not trust your memory.</li>
+<li>The spread is the big number minus the small number. That is the score.</li>
+</ul>
+<p><strong>Common setup, every challenge</strong> 1. Clean the base plate and module faces; chips under a part are the number-one cause of a bad reading. 2. Seat the module on the dowels by hand (it should drop, not need a tap); finger-tight + ¼ turn on both thumbscrews. 3. Zero the measurement reference on the <strong>fixture datum</strong>, not on the part. 4. Mark ten parts 1–10 on the same face, same orientation, with a paint marker. 5. Start the stopwatch at the first cutting motion; stop when the part leaves the nest.</p>
+<hr />
+<h2>1. Challenge 1 — wood board, 17 × 59 × 305 mm</h2>
+<table><thead><tr><th>Measurement</th><th>Instrument</th><th>Pass</th></tr></thead><tbody>
+<tr><td>Hole position from end stop</td><td>caliper, hole centre to end face</td><td>±0.30 mm</td></tr>
+<tr><td>Perpendicularity of hole</td><td>square on a drill rod, or pin in hole against square</td><td>≤ 0.5°</td></tr>
+<tr><td>Exit-face splinter</td><td>visual + 1 mm feeler between splinters</td><td>no splinter &gt; 1.0 mm</td></tr>
+<tr><td>Cycle time</td><td>stopwatch</td><td>≤ 30 s</td></tr>
+<tr><td>Repeatability, 10 parts</td><td>max − min of position</td><td>≤ 0.20 mm</td></tr>
+</tbody></table>
+<h2>2. Challenge 2 — ABS pipe split along centreline</h2>
+<table><thead><tr><th>Measurement</th><th>Instrument</th><th>Pass</th></tr></thead><tbody>
+<tr><td>Symmetry of split</td><td>caliper across each half at 3 stations</td><td>both halves 24.15 mm ±0.50 mm</td></tr>
+<tr><td>Straightness of cut</td><td>straightedge + feeler along the kerf</td><td>≤ 1.0 mm over 305 mm</td></tr>
+<tr><td>Melt smear / burr</td><td>visual at 3×, feeler</td><td>no smear; burr ≤ 0.5 mm</td></tr>
+<tr><td>Wall collapse at the cut</td><td>caliper across the cut edge</td><td>wall 5.1 mm ±0.3 mm</td></tr>
+<tr><td>Cycle time</td><td>stopwatch</td><td>≤ 60 s</td></tr>
+<tr><td>Repeatability, 10 parts</td><td>max − min of symmetry dimension</td><td>≤ 0.50 mm</td></tr>
+</tbody></table>
+<h2>3. Challenge 3 — flat stock, 59 × 59 × 1.0 mm</h2>
+<table><thead><tr><th>Measurement</th><th>Instrument</th><th>Pass</th></tr></thead><tbody>
+<tr><td>Hole position from fences</td><td>caliper or pin gauge against edge</td><td>±0.20 mm</td></tr>
+<tr><td>Hole diameter</td><td>plug gauge (go / no-go)</td><td>go enters, no-go does not</td></tr>
+<tr><td>Tear-out on exit face</td><td>backlight + 3× loupe</td><td>no tear-out; edge clean</td></tr>
+<tr><td>Flatness after drilling</td><td>dial indicator on surface plate</td><td>≤ 0.30 mm</td></tr>
+<tr><td>Cycle time</td><td>stopwatch</td><td>≤ 20 s</td></tr>
+<tr><td>Repeatability, 10 parts</td><td>max − min of position</td><td>≤ 0.15 mm</td></tr>
+</tbody></table>
+<h2>4. Challenge 4 — automated Lego line</h2>
+<table><thead><tr><th>Measurement</th><th>Instrument</th><th>Pass</th></tr></thead><tbody>
+<tr><td>Consecutive cars without intervention</td><td>count</td><td>20</td></tr>
+<tr><td>Cycle time</td><td>PLC counter / stopwatch over 10 cycles</td><td>≤ 12 s</td></tr>
+<tr><td>First-pass yield</td><td>accepted ÷ attempted</td><td>≥ 95%</td></tr>
+<tr><td>Jam recovery</td><td>timed procedure, no reaching into the nest</td><td>≤ 60 s</td></tr>
+<tr><td>Fail-safe behaviour</td><td>remove one part mid-cycle</td><td>line halts, station light on, no press fire</td></tr>
+</tbody></table>
+<hr />
+<h2>Record sheet</h2>
+<p>``` Challenge: ____   Part: ______________   Fixture/module: __________   Date: ________ Operator: __________   Ambient: ____ °C   Backing block used: Y / N   Block age: ____ parts</p>
+<p>Part | Cycle s | Position dev (mm) | Perp / gauge | Burr or tear-out (mm) | Pass? -----+---------+-------------------+--------------+-----------------------+------ 1  |         |                   |              |                       | 2  |         |                   |              |                       | 3  |         |                   |              |                       | 4  |         |                   |              |                       | 5  |         |                   |              |                       | 6  |         |                   |              |                       | 7  |         |                   |              |                       | 8  |         |                   |              |                       | 9  |         |                   |              |                       | 10  |         |                   |              |                       |</p>
+<p>Mean deviation: ______   Max − Min (repeatability): ______   Mean cycle: ______ Backing block replaced at part: ____   PASS / FAIL: ______   Notes: __________________ ```</p>
+<p><strong>ABS symmetry sub-sheet (Challenge 2)</strong></p>
+<p>``<code> Station along length (mm) |  Upper half (mm) |  Lower half (mm)  |  Difference 0               |                  |                   | 100              |                  |                   | 200              |                  |                   | 305              |                  |                   | </code>``</p>
+<h2>Failure order of investigation</h2>
+<p>Do not re-run until you have checked, in this order:</p>
+<p>1. <strong>Chips or dust</strong> under the part or under the module (most common). 2. <strong>Clamp</strong> not fully over-centre, or clamped on the hole line instead of beside it. 3. <strong>Dowel pins</strong> not seated, or module swapped without re-zeroing. 4. <strong>Backing block</strong> exhausted (wood/ABS witness hole ragged, MDF torn). 5. <strong>Bushing or kerf slot</strong> worn — both are designed to be replaced in under a minute. 6. <strong>Part</strong> out of spec on receipt (check the sample log from §4 of the design doc).</p>
+<h2>Filming notes (the video is part of the submission)</h2>
+<ul>
+<li>Show the setup being zeroed, not just the cut.</li>
+<li>Show the gauge <strong>going in</strong> and the no-go <strong>stopping</strong>.</li>
+<li>Get the caliper digits legible on camera; if they are not, overlay them.</li>
+<li>End on the ten parts laid out in a row — with the record sheet visible. That is the proof shot.</li>
+<li>Narrate <em>why</em> each feature exists while you touch it: bushing, stop, clamp position, backing block.</li>
+</ul>
+<h2>After the test: clean up</h2>
+<table><thead><tr><th>What</th><th>Where it goes</th></tr></thead><tbody>
+<tr><td>Test parts</td><td>keep with the report, or scrape only if the instructor says so</td></tr>
+<tr><td>Used backing blocks and worn bushings</td><td>scrap bin, with a note of parts lasted</td></tr>
+<tr><td>Printed sheets</td><td>paper bin; only the signed sheet stays</td></tr>
+<tr><td>Sharps (1 mm slivers, deburr cloth)</td><td>labeled sharps cup, sealed</td></tr>
+<tr><td>Failed photos, duplicate exports</td><td>delete; keep one folder with clear names</td></tr>
+</tbody></table>
+<p><strong>Tidy check before you leave:</strong> bench empty, tools on the shadow board, clamps open, machine off, guard down, sample box closed, bins emptied or labeled, and one folder with the report and the video link in it.</p>
+</main>
+<footer class="foot">
+  Original work · MIT © David Sitthideth · built from the MEC 404 challenge briefings and the BAS-META development plan
+</footer>
+</body>
+</html>

@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Challenge 4 — Automated Lego-Car Assembly Line</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' class='x' fill='%231b1f24'/%3E%3Cpath d='M8 22V10h10M8 16h8' stroke='%23c4571c' stroke-width='2.5' fill='none'/%3E%3C/svg%3E" />
+<link rel="stylesheet" href="../assets/site.css" />
+</head>
+<body>
+<header class="bar">
+  <a class="brand" href="../index.html">MEC 404 · FIXTURES &amp; WORKFLOW</a>
+  <nav>
+    <a href="../index.html">Start</a>
+    <a href="./SIX-DIVISIONS.html">Six divisions</a>
+    <a href="./POC_DESIGN.html">Design</a>
+    <a href="./ACCEPTANCE_TEST.html">Test</a>
+    <a href="./ASSEMBLY_FLOW.html">Line</a>
+    <a href="../video/out/fixture-poc.mp4">Video</a>
+  </nav>
+</header>
+<main>
+<h1>Challenge 4 — Automated Lego-Car Assembly Line</h1>
+<p><strong>Brief:</strong> "an automated process, machine centred, with no human interaction other than to initialize the process", input stage → output stage, with a process flow chart, eight-step documentation <strong>for each assembly step</strong>, and a narrated <strong>training video</strong> for the operator who runs the line.</p>
+<h3>In plain words</h3>
+<ul>
+<li>The line builds the car without hands. A person only starts it.</li>
+<li>Every station checks that a part is there before it presses.</li>
+<li>If a part is on wrong, it cannot seat. So the line refuses it.</li>
+<li>If a part is missing, the line stops. It does not press an empty nest.</li>
+<li>After the run, the line is off, the nests are empty, and the floor is checked for small parts.</li>
+</ul>
+<hr />
+<h2>1. Process flow chart</h2>
+<p>``<code> INPUT STAGE                          ASSEMBLY STAGES (indexing)                       OUTPUT ┌───────────┐   ┌──────────┐   ┌──────────┐   ┌──────────┐   ┌──────────┐   ┌──────────┐   ┌────────┐ │  S0 KIT   │──►│ S1 CHASSIS│──►│ S2 AXLES │──►│ S3 WHEELS│──►│  S4 BODY │──►│  S5 ROOF │──►│ S6 CHECK│──┐ │  magazine │   │  nest     │   │  2 presses│  │ 4 presses│  │ 2-pin nest│  │ recess   │   │  sensors │  │ └───────────┘   └──────────┘   └──────────┘   └──────────┘   └──────────┘   └──────────┘   └────┬─────┘  │ ▲                                                                                          │        │ │  operator: load magazine, press START, clear a flagged jam only                              │ │                                                                                          ▼        ▼ └──────────────────────────────  S7 OUTPUT CHUTE  ◄──── pass ────  check OK       reject bin ───►  tagged </code>``</p>
+<p><strong>Cycle:</strong> 12 s per car (5 cars/min). Takt is set by S4 (body press), the longest station. <strong>Transport:</strong> indexing table with 8 nests; one nest = one fixture. Nests repeat position to every actuator, which is the same argument as the dowel-pin base plate in the fixturing challenges.</p>
+<h2>2. Station documentation — the eight steps per station</h2>
+<p>Each station is documented with the same eight steps, so a station is a small, complete design:</p>
+<table><thead><tr><th>Step</th><th>S1 Chassis</th></tr></thead><tbody>
+<tr><td>1 Requirement</td><td>Chassis seated flat, square to the nest, ready for axle presses</td></tr>
+<tr><td>2 Locating</td><td>4 wall nest + centre boss; 3-2-1 on the underside and two edges</td></tr>
+<tr><td>3 Clamping</td><td>Vacuum cup (or light spring finger) holds the chassis down against press force</td></tr>
+<tr><td>4 Support</td><td>Nest floor is fully supported; press reaction goes into the nest, not the chassis</td></tr>
+<tr><td>5 Guidance</td><td>Nest walls are 0.2 mm clearance: the chassis cannot enter rotated</td></tr>
+<tr><td>6 Clearance/safety</td><td>Press guard interlocked; nest open at the front for the index, closed at the press</td></tr>
+<tr><td>7 Build</td><td>MDF/3D-printed nest on the index table</td></tr>
+<tr><td>8 Measure</td><td>Nest repeatability ≤ 0.2 mm; sensor confirms part present before press enable</td></tr>
+</tbody></table>
+<table><thead><tr><th>Step</th><th>S2 Axles</th><th>S3 Wheels</th><th>S4 Body</th><th>S5 Roof</th><th>S6 Check</th></tr></thead><tbody>
+<tr><td>1 Requirement</td><td>2 axles pressed to click</td><td>4 wheels pressed to click</td><td>shell on 2 pins, flush</td><td>plate in recess, flush</td><td>car passes: wheels spin, height in spec</td></tr>
+<tr><td>2 Locating</td><td>V-groove pin guides per axle</td><td>4 funnel guides over wheel bosses</td><td>2 vertical pins through shell holes</td><td>recess pocket</td><td>car held in a V-block cradle</td></tr>
+<tr><td>3 Clamping</td><td>Press ram pushes axle; chassis held by nest</td><td>Ram presses wheel onto boss</td><td>Ram presses shell front then rear</td><td>Ram presses plate</td><td>light spring hold-down</td></tr>
+<tr><td>4 Support</td><td>Chassis boss backs the axle (no snap-through)</td><td>Chassis web backs the wheel</td><td>Nest floor backs the shell</td><td>Chassis roof rail backs the plate</td><td>Cradle backs the wheels</td></tr>
+<tr><td>5 Guidance</td><td>Chamfered pin entry, 1 mm lead</td><td>Funnel ±2 mm capture</td><td>Pins are asymmetric: wrong orientation cannot seat</td><td>Recess depth rejects a wrong plate</td><td>Go/no-go feeler + spin roller</td></tr>
+<tr><td>6 Clearance/safety</td><td>Guard interlock; no pinch at the ram</td><td>Chute feeds one wheel per cycle</td><td>Clearance for a mis-seated shell to be refused, not crushed</td><td>Recess is open to the reject chute</td><td>Reject bin beside the station</td></tr>
+<tr><td>7 Build</td><td>Lego-built press + 3D-printed guides</td><td>Gravity chute + ram</td><td>2-pin nest block</td><td>Recessed plate block</td><td>Roller + height gauge</td></tr>
+<tr><td>8 Measure</td><td>Press force/time window; axle depth 0.1 mm</td><td>Wheel spin by hand-check roller</td><td>Shell flush ≤ 0.5 mm</td><td>Plate proud ≤ 0.3 mm</td><td>≥ 95% first-pass yield</td></tr>
+</tbody></table>
+<h2>3. Control narrative (PLC / relay logic)</h2>
+<p><strong>Inputs (X)</strong></p>
+<table><thead><tr><th>Tag</th><th>Device</th><th>Meaning</th></tr></thead><tbody>
+<tr><td>X0</td><td>Start pushbutton</td><td>operator initializes the line</td></tr>
+<tr><td>X1</td><td>Stop / E-stop</td><td>halts all outputs</td></tr>
+<tr><td>X2</td><td>Index "home" prox</td><td>table is at a station</td></tr>
+<tr><td>X3–X8</td><td>Part-present sensors S1…S6</td><td>nest loaded / part seated</td></tr>
+<tr><td>X9</td><td>Check pass prox</td><td>car meets the gauge</td></tr>
+<tr><td>X10</td><td>Jam reset</td><td>operator acknowledges a flagged station</td></tr>
+</tbody></table>
+<p><strong>Outputs (Y)</strong></p>
+<table><thead><tr><th>Tag</th><th>Device</th></tr></thead><tbody>
+<tr><td>Y0</td><td>Index motor (one station per cycle)</td></tr>
+<tr><td>Y1–Y5</td><td>Press solenoids S1…S5</td></tr>
+<tr><td>Y6</td><td>Pass gate (diverter)</td></tr>
+<tr><td>Y7</td><td>Reject gate</td></tr>
+<tr><td>Y8</td><td>Station light tower</td></tr>
+</tbody></table>
+<p><strong>Cycle logic (one rung per line, mirrored in the flow chart)</strong> ``<code> IF Start AND all part-present sensors OK AND NOT E-stop: index to next station (Y0 one pulse) at each station: IF part present -&gt; fire press (Y1..Y5), wait press complete at S6: IF pass -&gt; Y6 diverter ; ELSE -&gt; Y7 reject + light temperature/force timeout at any press -&gt; halt line, light station, wait for X10 </code>`` <strong>Fail-safe rule:</strong> no press fires without its own part-present signal. A missing part halts the line instead of pressing an empty nest — that is the difference between a jam and a broken machine.</p>
+<h2>4. Poka-yoke (why quality is not an inspection step)</h2>
+<ul>
+<li><strong>Shell on 2 asymmetric pins</strong> — a reversed shell physically cannot seat, so S4 refuses it.</li>
+<li><strong>Recess depth at S5</strong> — a wrong roof plate sits 3 mm proud and the check station's gauge rejects it.</li>
+<li><strong>Funnel guides ±2 mm at S3</strong> — a mis-fed wheel is centred instead of crushed.</li>
+<li><strong>Part-present per station</strong> — an empty nest stops the line rather than making a scrap car.</li>
+</ul>
+<h2>5. Jam recovery (the only human interaction allowed)</h2>
+<table><thead><tr><th>Symptom</th><th>Meaning</th><th>Action</th></tr></thead><tbody>
+<tr><td>Station light solid</td><td>part missing at that nest</td><td>open the guard <strong>only after E-stop</strong>, place the part, reset</td></tr>
+<tr><td>Station light flashing</td><td>press timed out (mis-seat)</td><td>remove the car to the reject bin, log the part, reset</td></tr>
+<tr><td>Index fault</td><td>table not home</td><td>check X2 prox, clear obstruction, reset home</td></tr>
+<tr><td>Repeated reject at S6</td><td>upstream drift (wheel not seated)</td><td>check S3 press depth before restarting</td></tr>
+</tbody></table>
+<p>Never reach into a nest while the line is energized. The guard interlock is the only reason this procedure is safe; do not defeat it to "save time".</p>
+<h2>6. Training video script (what the submission video must show)</h2>
+<p>The brief says a person should be able to support the process <strong>from the video alone</strong>. Structure as a task-module video, not a documentary:</p>
+<table><thead><tr><th>Time</th><th>Shot</th><th>Narration focus</th></tr></thead><tbody>
+<tr><td>0:00–0:15</td><td>line at rest, wide</td><td>what the line makes, cycle time, one car per 12 s</td></tr>
+<tr><td>0:15–0:35</td><td>S0–S1</td><td>how to load the magazine, what the start sequence is, what "all sensors OK" looks like</td></tr>
+<tr><td>0:35–1:10</td><td>S2–S5 close-ups</td><td>what a good press sounds/looks like at each station; the two nests that refuse wrong parts</td></tr>
+<tr><td>1:10–1:30</td><td>S6 check + diverter</td><td>pass/reject path, where the reject bin is, what gets logged</td></tr>
+<tr><td>1:30–1:50</td><td>deliberate mis-seat, guard up</td><td>the line halting rather than pressing — the fail-safe behaviour</td></tr>
+<tr><td>1:50–2:10</td><td>jam recovery</td><td>E-stop, clear, reset, restart; what never to do</td></tr>
+</tbody></table>
+<p><strong>Filming rules:</strong> narrate over the machine while it is idle and safe; never film with a guard defeated; show the light tower states explicitly (solid vs flashing) because that is what the operator will actually see.</p>
+<h2>7. Acceptance</h2>
+<table><thead><tr><th>Check</th><th>Pass</th></tr></thead><tbody>
+<tr><td>20 consecutive cars, zero intervention after start</td><td>20 / 20</td></tr>
+<tr><td>Cycle time over 10 cycles</td><td>≤ 12 s</td></tr>
+<tr><td>First-pass yield</td><td>≥ 95%</td></tr>
+<tr><td>Remove a part mid-cycle</td><td>line halts, station light on, no press fire</td></tr>
+<tr><td>Jam recovery, documented procedure only</td><td>≤ 60 s</td></tr>
+</tbody></table>
+<h2>8. Debris and tidy (kit and line)</h2>
+<table><thead><tr><th>What</th><th>Where it goes</th></tr></thead><tbody>
+<tr><td>Empty LEGO bags and film</td><td>plastic recycling, flattened</td></tr>
+<tr><td>Cardboard from the box</td><td>cardboard bin, flat</td></tr>
+<tr><td>Spare small parts</td><td>labeled zip bag, back in the kit box</td></tr>
+<tr><td>Booklet</td><td>clear sleeve, back in the box, page marked</td></tr>
+<tr><td>Failed photos and test clips</td><td>delete right away</td></tr>
+</tbody></table>
+<p><strong>Line shutdown, every time:</strong> press the e-stop, power down, leave the nests empty, guard down, and check the floor around the line with a light. Small parts on the floor are a choking hazard, and the LEGO booklet says so in print.</p>
+<p><strong>Tidy check:</strong> spares bagged, booklet stored, line off and e-stop pressed, floor checked, files named and filed.</p>
+</main>
+<footer class="foot">
+  Original work · MIT © David Sitthideth · built from the MEC 404 challenge briefings and the BAS-META development plan
+</footer>
+</body>
+</html>

@@ -1,0 +1,1127 @@
+[
+  {
+    "id": "title",
+    "kind": "title",
+    "chapter": "MEC 404 · FIXTURES AND WORKFLOW",
+    "title": "Challenges 1–4, in full",
+    "narration": "MEC 404, fixtures and workflow. This is the complete proof of concept for four challenges: drilling a wood board, splitting an ABS pipe, drilling one millimetre sheet, and automating a Lego car line. We go step by step: the method, each part, the fixture, the failure it prevents, and the measurement that proves it.",
+    "index": 0,
+    "audioDur": 19.248005,
+    "start": 0,
+    "dur": 20.5,
+    "frames": 369
+  },
+  {
+    "id": "overview",
+    "kind": "bullets",
+    "chapter": "DELIVERABLES",
+    "title": "What each challenge asks for",
+    "narration": "Every challenge wants three things. A development plan that documents the eight steps. A fixture design package, as dimensioned views. And a narrated acceptance test video. The grade is not for a clever drawing; it is for evidence that the process repeats.",
+    "items": [
+      [
+        "DEVELOPMENT PLAN",
+        "the eight steps, documented, with reasoning"
+      ],
+      [
+        "FIXTURE DESIGN PACKAGE",
+        "dimensioned views of the module, stop, clamps, backing"
+      ],
+      [
+        "ACCEPTANCE VIDEO",
+        "narrated walkthrough: setup, operation, measurement, ten parts"
+      ],
+      [
+        "BUILT PROOF",
+        "a prototype that can actually make the part, not just a model"
+      ]
+    ],
+    "index": 1,
+    "audioDur": 15.744014,
+    "start": 20.5,
+    "dur": 17,
+    "frames": 306
+  },
+  {
+    "id": "method",
+    "kind": "steps8",
+    "chapter": "THE METHOD",
+    "title": "The eight steps, applied to every challenge",
+    "narration": "The eight steps are the spine of this package. Understand the requirement, choose the locating scheme, choose the clamping scheme, support the part against tool force, guide the tool, manage waste and safety, build the cheapest proof, then measure and revise. Each challenge fills the same eight boxes, which is why the designs can be compared.",
+    "index": 2,
+    "audioDur": 19.68,
+    "start": 37.5,
+    "dur": 21,
+    "frames": 378
+  },
+  {
+    "id": "platform",
+    "kind": "bullets",
+    "chapter": "CH 1–3 · PLATFORM",
+    "title": "One base plate, three modules",
+    "figure": "platform",
+    "narration": "The three fixturing challenges share one base plate: three hundred by two hundred by twelve millimetres. A fifty millimetre grid of M6 holes gives mounting positions, but position comes from two dowel pins, not from the tapped holes. Two thumbscrews hold each module, and the changeover target is thirty seconds.",
+    "items": [
+      [
+        "DATUM",
+        "two Ø8 dowels on a 200 mm baseline — the same datum every module"
+      ],
+      [
+        "GRID",
+        "M6 on 50 mm pitch: mounting only, never the reference"
+      ],
+      [
+        "CLAMP",
+        "two M6 thumbscrews, tool-less, 30 s changeover"
+      ],
+      [
+        "NO RE-INDICATING",
+        "the press spindle is never re-referenced between modules"
+      ]
+    ],
+    "index": 3,
+    "audioDur": 19.032018,
+    "start": 58.5,
+    "dur": 20.5,
+    "frames": 369
+  },
+  {
+    "id": "datum",
+    "kind": "bullets",
+    "chapter": "THE METHOD · STEP 2",
+    "title": "Locating: 3-2-1, and what it removes",
+    "figure": "321",
+    "narration": "Locating is counting degrees of freedom. A primary face removes three: one translation and two rotations. A secondary face removes two more, a tertiary face removes the last. If a part can still rotate or slide, the fixture is not locating it — the operator is, and the operator will not repeat.",
+    "items": [
+      [
+        "PRIMARY (3)",
+        "flat face: Z translation, X and Y rotation"
+      ],
+      [
+        "SECONDARY (2)",
+        "edge against a wall: X translation, Z rotation"
+      ],
+      [
+        "TERTIARY (1)",
+        "second edge or end stop: Y translation"
+      ],
+      [
+        "RULE",
+        "if the part can still rock, a clamp will not fix it — it will mask it"
+      ]
+    ],
+    "index": 4,
+    "audioDur": 19.032018,
+    "start": 79,
+    "dur": 20.5,
+    "frames": 369
+  },
+  {
+    "id": "clamping",
+    "kind": "bullets",
+    "chapter": "THE METHOD · STEP 3",
+    "title": "Clamping: force where it cannot distort",
+    "figure": "clamp",
+    "narration": "A clamp should push the part into its locators and nowhere else. Two rules govern everything here: never clamp on the hole line, because a clamp on the hole ovalises it and crushes the material; and clamp between supports, because clamping over an unsupported span bends the part and the bend becomes the measurement error.",
+    "items": [
+      [
+        "DIRECTION",
+        "push into the locators, not away from them"
+      ],
+      [
+        "POSITION",
+        "beside the feature, never on it"
+      ],
+      [
+        "MAGNITUDE",
+        "enough to stop movement, not enough to deform"
+      ],
+      [
+        "GAP STOP",
+        "a 0.5 mm shim under the screw stops over-tightening"
+      ]
+    ],
+    "index": 5,
+    "audioDur": 18.096009,
+    "start": 99.5,
+    "dur": 19.5,
+    "frames": 351
+  },
+  {
+    "id": "tidy1",
+    "kind": "tidy",
+    "chapter": "DIVISION 1 · TIDY",
+    "title": "The bench stays clear",
+    "narration": "First, keep the bench clear. Drafts go in the paper bin. Cardboard goes in scrap. Cables get coiled. If you cannot say where a thing goes, it does not go on the bench.",
+    "debris": [
+      [
+        "paper drafts",
+        "paper bin"
+      ],
+      [
+        "cardboard mock-ups",
+        "scrap, flat"
+      ],
+      [
+        "wire offcuts",
+        "parts bin"
+      ],
+      [
+        "duplicate files",
+        "delete"
+      ]
+    ],
+    "checks": [
+      "Bench clear",
+      "Tools in tray",
+      "Cables coiled",
+      "Three bins labeled"
+    ],
+    "rule": "IF YOU CANNOT SAY WHERE IT GOES, IT DOES NOT GO ON THE BENCH",
+    "index": 6,
+    "audioDur": 10.488005,
+    "start": 119,
+    "dur": 11.5,
+    "frames": 207
+  },
+  {
+    "id": "ch1spec",
+    "kind": "bullets",
+    "chapter": "CH 1 · REQUIREMENT (STEP 1)",
+    "title": "Drill 1×3 wood boards, 305 mm long",
+    "figure": "board",
+    "narration": "Challenge one is a nominal one by three inch board: seventeen millimetres thick, fifty nine wide, three hundred and five long. The hole passes through the seventeen millimetre thickness, located from the end face, on a standard drill press. Wood is soft, abrasive, and anisotropic — which is exactly why it is a good training part.",
+    "items": [
+      [
+        "STOCK",
+        "1 × 3 nominal → 17 × 59 mm actual, 305 mm (12 in) length"
+      ],
+      [
+        "OPERATION",
+        "drill through 17 mm, position set from the end face"
+      ],
+      [
+        "MACHINE",
+        "standard drill press, no CNC"
+      ],
+      [
+        "TOLERANCE (proposed)",
+        "hole position ±0.30 mm, perpendicularity ≤ 0.5°"
+      ]
+    ],
+    "index": 7,
+    "audioDur": 20.016009,
+    "start": 130.5,
+    "dur": 21.5,
+    "frames": 387
+  },
+  {
+    "id": "ch1fail",
+    "kind": "failure",
+    "chapter": "CH 1 · FAILURE MODE (STEP 4)",
+    "title": "Why wood blows out, and what stops it",
+    "narration": "Drill into wood with nothing behind it and the bit tears the last fibres as it exits: a splintered crown around the hole. That is not a technique problem, it is a support problem. A consumable MDF block under the exit face converts a blow-out into a clean exit, and it is meant to be replaced, not preserved.",
+    "left": {
+      "label": "WITHOUT SUPPORT",
+      "lines": [
+        "bit exits into air",
+        "fibres tear out",
+        "splinter crown > 2 mm",
+        "hole edge ragged, diameter oversized"
+      ]
+    },
+    "right": {
+      "label": "WITH BACKING BLOCK",
+      "lines": [
+        "6 mm MDF under the exit",
+        "fibres cut against a surface",
+        "clean edge, no crown",
+        "block is consumable — replace at 10 parts"
+      ]
+    },
+    "index": 8,
+    "audioDur": 18.024014,
+    "start": 152,
+    "dur": 19.5,
+    "frames": 351
+  },
+  {
+    "id": "ch1fix",
+    "kind": "bullets",
+    "chapter": "CH 1 · FIXTURE (STEPS 2–6)",
+    "title": "Channel, end stop, bushing, backing",
+    "figure": "channel",
+    "narration": "The module is a channel machined to fifty nine millimetres internal width, so the board cannot rotate about its long axis. An adjustable end stop sets the hole position, and a bushing plate sets perpendicularity. Clamping is beside the hole, on the far side of the board, and the MDF backing sits between the board and the channel floor.",
+    "items": [
+      [
+        "LOCATE",
+        "59 mm channel walls (rot.) + floor (tilt) + end stop (length)"
+      ],
+      [
+        "CLAMP",
+        "cam clamp 25 mm from the hole, pushing down and against a wall"
+      ],
+      [
+        "GUIDE",
+        "hardened bushing plate Ø6/8/10, length ≥ 1.5 × drill Ø"
+      ],
+      [
+        "SUPPORT",
+        "consumable 6 mm MDF backing block under exit face"
+      ],
+      [
+        "WASTE",
+        "channel open at the bottom; dust port to shop vac"
+      ]
+    ],
+    "index": 9,
+    "audioDur": 19.824014,
+    "start": 171.5,
+    "dur": 21,
+    "frames": 378
+  },
+  {
+    "id": "ch1seq",
+    "kind": "sequence",
+    "chapter": "CH 1 · OPERATION",
+    "title": "Load, clamp, drill, unload",
+    "figure": "channel",
+    "narration": "The operator cycle is four moves: load the board against the stop, close the cam clamp, drill, release and unload. The target is thirty seconds. Notice what the operator does not do — there is no marking out, no measuring, no judgement. Position belongs to the fixture.",
+    "stages": [
+      "LOAD",
+      "CLAMP",
+      "DRILL",
+      "UNLOAD"
+    ],
+    "footer": "CYCLE TARGET ≤ 30 s",
+    "index": 10,
+    "audioDur": 16.824014,
+    "start": 192.5,
+    "dur": 18,
+    "frames": 324
+  },
+  {
+    "id": "ch1meas",
+    "kind": "measure",
+    "chapter": "CH 1 · STEP 8",
+    "title": "What gets measured, and with what",
+    "narration": "Every criterion has an instrument. Position from the end stop with a caliper. Perpendicularity with a pin in the hole against a square. Splinter with a one millimetre feeler between the fibres. Cycle with a stopwatch. Ten parts, and the spread is recorded — the best part is not evidence.",
+    "rows": [
+      [
+        "HOLE POSITION",
+        "caliper, centre to end face",
+        "±0.30 mm"
+      ],
+      [
+        "PERPENDICULARITY",
+        "pin + engineer's square",
+        "≤ 0.5°"
+      ],
+      [
+        "EXIT SPLINTER",
+        "1 mm feeler between fibres",
+        "no splinter > 1 mm"
+      ],
+      [
+        "CYCLE TIME",
+        "stopwatch",
+        "≤ 30 s"
+      ],
+      [
+        "REPEATABILITY",
+        "max − min over 10 parts",
+        "≤ 0.20 mm"
+      ]
+    ],
+    "index": 11,
+    "audioDur": 17.736009,
+    "start": 210.5,
+    "dur": 19,
+    "frames": 342
+  },
+  {
+    "id": "tidy2",
+    "kind": "tidy",
+    "chapter": "DIVISION 2 · TIDY",
+    "title": "Chips, dust, and used blocks",
+    "narration": "Wood chips stay in the channel, and the vacuum takes them. MDF dust goes in the machine. Used backing blocks go to scrap. Bits go in the bad tool cup, never back in the drawer.",
+    "debris": [
+      [
+        "wood chips",
+        "vacuum, then bin"
+      ],
+      [
+        "MDF dust",
+        "vacuum"
+      ],
+      [
+        "used backing block",
+        "scrap"
+      ],
+      [
+        "dull or bent bit",
+        "bad-tool cup"
+      ]
+    ],
+    "checks": [
+      "Channel brushed out",
+      "Block turned fresh",
+      "Clamp open",
+      "Floor swept"
+    ],
+    "rule": "CHIPS NEVER GET WIPED ONTO THE FLOOR",
+    "index": 12,
+    "audioDur": 10.584014,
+    "start": 229.5,
+    "dur": 12,
+    "frames": 216
+  },
+  {
+    "id": "ch2spec",
+    "kind": "bullets",
+    "chapter": "CH 2 · REQUIREMENT (STEP 1)",
+    "title": "Split 1½ inch ABS along the centreline",
+    "figure": "tube",
+    "narration": "Challenge two is the hard one: one and a half inch ABS pipe, split lengthwise into two equal halves, with a miter or circular saw. Forty eight point three outside, thirty eight point one inside, five point one wall. The cut must follow the centreline along the whole length, and the two halves must match.",
+    "items": [
+      [
+        "STOCK",
+        "ABS tube OD 48.3 mm, ID 38.1 mm, wall 5.1 mm"
+      ],
+      [
+        "OPERATION",
+        "rip along the axis into two halves"
+      ],
+      [
+        "MACHINE",
+        "miter saw or circular saw"
+      ],
+      [
+        "TOLERANCE (proposed)",
+        "halves 24.15 ±0.50 mm, straightness ≤ 1.0 mm over 305"
+      ]
+    ],
+    "index": 13,
+    "audioDur": 19.248005,
+    "start": 241.5,
+    "dur": 20.5,
+    "frames": 369
+  },
+  {
+    "id": "ch2fail",
+    "kind": "failure",
+    "chapter": "CH 2 · FAILURE MODE",
+    "title": "A round part wants to rotate",
+    "narration": "Put a tube in a vice and the saw's first tooth engagement rotates it. The cut leaves the centreline and walks around the circumference, and because the wall is only five millimetres, it also collapses under clamp load. Both failures come from the same mistake: the fixture does not define the cut plane.",
+    "left": {
+      "label": "VICE ONLY",
+      "lines": [
+        "part rotates on first tooth contact",
+        "cut wanders off centreline",
+        "clamp load ovalises the wall",
+        "two halves no longer match"
+      ]
+    },
+    "right": {
+      "label": "CRADLE + KERF SLOT",
+      "lines": [
+        "180° cradle removes rotation",
+        "blade enters through a slot — plane fixed",
+        "clamps either side of the slot",
+        "offcut supported so it cannot drop"
+      ]
+    },
+    "index": 14,
+    "audioDur": 17.184014,
+    "start": 262,
+    "dur": 18.5,
+    "frames": 333
+  },
+  {
+    "id": "ch2fix",
+    "kind": "bullets",
+    "chapter": "CH 2 · FIXTURE (STEPS 2–6)",
+    "title": "The cradle is the datum",
+    "figure": "cradle",
+    "narration": "The cradle is machined to the pipe diameter, holding one hundred and eighty degrees. A three millimetre slot through its crown is the only path the blade can take, so the cut plane is a property of the fixture, not of the operator's eye. Two clamps sit either side of the slot, never over it, and an HDPE block catches the exit to show feed-rate problems.",
+    "items": [
+      [
+        "LOCATE",
+        "half-round cradle 48.3 mm +0.1 clearance, axial end stop"
+      ],
+      [
+        "CUT PLANE",
+        "3 mm kerf slot through the crown — the only blade path"
+      ],
+      [
+        "CLAMP",
+        "two over-centre clamps either side of the slot"
+      ],
+      [
+        "SUPPORT",
+        "offcut half carried by a matching cradle segment + roller stand"
+      ],
+      [
+        "WASTE/SAFETY",
+        "vacuum at the kerf, guard never pinned, offcut secured"
+      ]
+    ],
+    "index": 15,
+    "audioDur": 21.264014,
+    "start": 280.5,
+    "dur": 22.5,
+    "frames": 405
+  },
+  {
+    "id": "ch2seq",
+    "kind": "sequence",
+    "chapter": "CH 2 · OPERATION",
+    "title": "Two passes, one centreline",
+    "figure": "cradle",
+    "narration": "The cut is made in two passes so the blade never has to clear a full wall in one go, and so the kerf stays in the slot. Load against the stop, clamp both sides, cut the first pass, then complete the split. Target sixty seconds. Melting, not cutting, is the failure to watch for on ABS.",
+    "stages": [
+      "LOAD",
+      "CLAMP",
+      "PASS 1",
+      "PASS 2"
+    ],
+    "footer": "CYCLE TARGET ≤ 60 s · TWO PASSES",
+    "index": 16,
+    "audioDur": 17.88,
+    "start": 303,
+    "dur": 19,
+    "frames": 342
+  },
+  {
+    "id": "ch2meas",
+    "kind": "measure",
+    "chapter": "CH 2 · STEP 8",
+    "title": "Symmetry at three stations",
+    "narration": "A single caliper reading at one point proves nothing on a split tube. Measure both halves at zero, one hundred, two hundred and three hundred millimetres: if the cut is drifting, the difference grows along the length. Straightness with a straightedge and feeler, and melt smear inspected at three times magnification.",
+    "rows": [
+      [
+        "SYMMETRY",
+        "caliper across each half at 4 stations",
+        "24.15 ±0.50 mm"
+      ],
+      [
+        "STRAIGHTNESS",
+        "straightedge + feeler along kerf",
+        "≤ 1.0 mm / 305"
+      ],
+      [
+        "WALL COLLAPSE",
+        "caliper across cut edge",
+        "5.1 ±0.3 mm"
+      ],
+      [
+        "MELT / BURR",
+        "visual at 3× + feeler",
+        "no smear, burr ≤ 0.5 mm"
+      ],
+      [
+        "REPEATABILITY",
+        "max − min of symmetry, 10 parts",
+        "≤ 0.50 mm"
+      ]
+    ],
+    "index": 17,
+    "audioDur": 18,
+    "start": 322,
+    "dur": 19,
+    "frames": 342
+  },
+  {
+    "id": "tidy3",
+    "kind": "tidy",
+    "chapter": "DIVISION 3 · TIDY",
+    "title": "Plastic goes where it should",
+    "narration": "Plastic strings stick to everything, so vacuum at the kerf. Offcut halves are parts, not trash. A melted witness block is used up, so swap it. Wipe the cradle, or grit moves the next cut.",
+    "debris": [
+      [
+        "plastic strings",
+        "vacuum at kerf"
+      ],
+      [
+        "offcut halves",
+        "labeled tray"
+      ],
+      [
+        "melted witness block",
+        "swap, then scrap"
+      ],
+      [
+        "static dust",
+        "vacuum, not sink"
+      ]
+    ],
+    "checks": [
+      "Cradle slot clean",
+      "Clamps open",
+      "Guard down",
+      "Halves labeled"
+    ],
+    "rule": "GRIT IN THE SEAT MOVES THE NEXT CUT",
+    "index": 18,
+    "audioDur": 11.736009,
+    "start": 341,
+    "dur": 13,
+    "frames": 234
+  },
+  {
+    "id": "ch3spec",
+    "kind": "bullets",
+    "chapter": "CH 3 · REQUIREMENT (STEP 1)",
+    "title": "Drill 59 × 59 × 1 mm sheet",
+    "figure": "sheet",
+    "narration": "Challenge three is a three by three inch square of one millimetre sheet: fifty nine by fifty nine, one millimetre thick. A drill press will happily push a one millimetre sheet into a dish and tear the underside on exit. Both problems are support problems, and both are solved below the part.",
+    "items": [
+      [
+        "STOCK",
+        "3 × 3 nominal → 59 × 59 mm, 1.0 mm thick"
+      ],
+      [
+        "OPERATION",
+        "drill through, pattern referenced to two edges"
+      ],
+      [
+        "MACHINE",
+        "standard drill press"
+      ],
+      [
+        "TOLERANCE (proposed)",
+        "position ±0.20 mm, flatness ≤ 0.30 mm, no tear-out"
+      ]
+    ],
+    "index": 19,
+    "audioDur": 18.024014,
+    "start": 354,
+    "dur": 19.5,
+    "frames": 351
+  },
+  {
+    "id": "ch3fail",
+    "kind": "failure",
+    "chapter": "CH 3 · FAILURE MODE",
+    "title": "Thin sheet fails two ways at once",
+    "narration": "Clamp a one millimetre sheet at its edges and the middle bows upward; drill it and the bit pulls the material down into a dish. Exit into air and the underside tears. The fix is not a better clamp, it is a pressure plate that spreads load, and a backing that gives the bit something to cut against.",
+    "left": {
+      "label": "EDGE CLAMP, NO BACKING",
+      "lines": [
+        "sheet dishes under clamp load",
+        "drill pulls material down",
+        "exit face tears out",
+        "flatness and position both fail"
+      ]
+    },
+    "right": {
+      "label": "PRESSURE PLATE + MDF",
+      "lines": [
+        "load spread around the hole",
+        "gap stops limit over-tightening",
+        "fresh MDF under each hole",
+        "breakthrough limited to 0.5 mm"
+      ]
+    },
+    "index": 20,
+    "audioDur": 16.536009,
+    "start": 373.5,
+    "dur": 18,
+    "frames": 324
+  },
+  {
+    "id": "ch3fix",
+    "kind": "bullets",
+    "chapter": "CH 3 · FIXTURE (STEPS 2–6)",
+    "title": "Fences, pressure plate, backing",
+    "figure": "sheetfix",
+    "narration": "Two machined fences give the corner datum, and a spring plunger pushes the sheet into that corner every time. A polycarbonate pressure plate carries the bushings and clamps around the hole — its clearance hole is larger than the bushing. A four-position MDF backing gives a fresh patch under each hole, and the spindle depth stop limits breakthrough to half a millimetre.",
+    "items": [
+      [
+        "LOCATE",
+        "two ground fences + spring plunger into the corner"
+      ],
+      [
+        "CLAMP",
+        "4 mm polycarbonate plate with bushing clearance holes"
+      ],
+      [
+        "LIMIT",
+        "0.5 mm gap stops under clamp screws — no dishing"
+      ],
+      [
+        "SUPPORT",
+        "6 mm MDF indexable to 4 fresh patches"
+      ],
+      [
+        "GUIDE",
+        "Ø4/6/8 bushings + spindle depth stop, 0.5 mm breakthrough"
+      ]
+    ],
+    "index": 21,
+    "audioDur": 20.688005,
+    "start": 391.5,
+    "dur": 22,
+    "frames": 396
+  },
+  {
+    "id": "ch3seq",
+    "kind": "sequence",
+    "chapter": "CH 3 · OPERATION",
+    "title": "Twenty seconds, no marking out",
+    "figure": "sheetfix",
+    "narration": "Load into the corner, drop the pressure plate, drill through the bushing, lift and deburr on the block that sits at fixture height. Twenty seconds, and the operator never marks a line. The bushing plate carries the pattern, which is why the second part matches the first.",
+    "stages": [
+      "LOAD",
+      "CLAMP",
+      "DRILL",
+      "DEBURR"
+    ],
+    "footer": "CYCLE TARGET ≤ 20 s",
+    "index": 22,
+    "audioDur": 15.096009,
+    "start": 413.5,
+    "dur": 16.5,
+    "frames": 297
+  },
+  {
+    "id": "ch3meas",
+    "kind": "measure",
+    "chapter": "CH 3 · STEP 8",
+    "title": "Position, gauge, flatness, tear-out",
+    "narration": "Position is measured from the fences, not from the part's edge. Diameter is a go/no-go plug gauge, so two people agree. Flatness goes on a surface plate with a dial indicator. Tear-out is checked with a backlight and a loupe, because a torn edge can look acceptable from above.",
+    "rows": [
+      [
+        "POSITION",
+        "caliper from fence corner",
+        "±0.20 mm"
+      ],
+      [
+        "DIAMETER",
+        "go / no-go plug gauge",
+        "go enters, no-go stops"
+      ],
+      [
+        "FLATNESS",
+        "dial indicator on surface plate",
+        "≤ 0.30 mm"
+      ],
+      [
+        "TEAR-OUT",
+        "backlight + 3× loupe",
+        "none"
+      ],
+      [
+        "REPEATABILITY",
+        "max − min, 10 parts",
+        "≤ 0.15 mm"
+      ]
+    ],
+    "index": 23,
+    "audioDur": 16.992018,
+    "start": 430,
+    "dur": 18,
+    "frames": 324
+  },
+  {
+    "id": "tidy4",
+    "kind": "tidy",
+    "chapter": "DIVISION 4 · TIDY",
+    "title": "Slivers are sharps",
+    "narration": "One millimeter slivers are razor sharp. They go in a labeled cup, because a magnet will not catch them. The sheet goes flat in a folder. Check the floor with a torch before you leave.",
+    "debris": [
+      [
+        "1 mm slivers",
+        "sharps cup"
+      ],
+      [
+        "deburr cloth",
+        "sharps cup"
+      ],
+      [
+        "used MDF patch",
+        "scrap"
+      ],
+      [
+        "failed prints",
+        "paper bin"
+      ]
+    ],
+    "checks": [
+      "Sheet flat in folder",
+      "Plate on hook",
+      "Cup sealed",
+      "Floor checked"
+    ],
+    "rule": "A MAGNET WILL NOT CATCH ALUMINUM OR PLASTIC",
+    "index": 24,
+    "audioDur": 10.944014,
+    "start": 448,
+    "dur": 12,
+    "frames": 216
+  },
+  {
+    "id": "accept",
+    "kind": "bullets",
+    "chapter": "ACCEPTANCE · THE PROTOCOL",
+    "title": "Ten parts, recorded, in this order",
+    "narration": "Acceptance is a fixed sequence so the numbers are comparable. Clean and re-seat the module by hand, zero the reference on the fixture datum, mark ten parts on the same face, then run them and record cycle time and every measurement. If something fails, the investigation order is fixed: chips, clamp, dowels, backing, bushing, then the part itself.",
+    "items": [
+      [
+        "SETUP",
+        "clean faces, module on dowels by hand, zero on the fixture datum"
+      ],
+      [
+        "MARK",
+        "10 parts, same face, same orientation"
+      ],
+      [
+        "RUN",
+        "record cycle time per part; stop when the part leaves the nest"
+      ],
+      [
+        "MEASURE",
+        "position, gauge, defect limit, flatness where relevant"
+      ],
+      [
+        "RECORD",
+        "mean, max − min, and pass/fail — the sheet is the evidence"
+      ]
+    ],
+    "index": 25,
+    "audioDur": 20.952018,
+    "start": 460,
+    "dur": 22,
+    "frames": 396
+  },
+  {
+    "id": "acceptchart",
+    "kind": "chart",
+    "chapter": "ACCEPTANCE · RESULT",
+    "title": "The spread is the number that matters",
+    "narration": "Ten parts plotted against the tolerance band. Every part is inside plus or minus ten hundredths, which is necessary — but the useful number is the spread between best and worst, because that is what predicts the eleventh part. A tight spread with every reading off-centre is a fixture that needs adjusting, not failing.",
+    "values": [
+      0.02,
+      0.01,
+      0.02,
+      0,
+      -0.01,
+      0.01,
+      0,
+      -0.02,
+      0.02,
+      0
+    ],
+    "spread": "SPREAD 0.04 mm · PASS",
+    "index": 26,
+    "audioDur": 18.72,
+    "start": 482,
+    "dur": 20,
+    "frames": 360
+  },
+  {
+    "id": "ch4brief",
+    "kind": "bullets",
+    "chapter": "CH 4 · REQUIREMENT",
+    "title": "An automated line, not seven manual stations",
+    "narration": "Challenge four changes character. The brief asks for an automated process, machine centred, with no human interaction other than to initialize it. That rules out a row of people pressing parts: the line has to sequence itself, sense that a part is present, and refuse a bad part without anyone watching.",
+    "items": [
+      [
+        "REQUIREMENT",
+        "automated, input stage to output stage"
+      ],
+      [
+        "HUMAN ROLE",
+        "initialize, then respond only to a flagged fault"
+      ],
+      [
+        "DELIVERABLES",
+        "flow chart + eight steps per station + training video"
+      ],
+      [
+        "ACCEPTANCE (proposed)",
+        "20 cars, zero interventions, ≤ 12 s cycle, ≥ 95% first pass"
+      ]
+    ],
+    "index": 27,
+    "audioDur": 17.76,
+    "start": 502,
+    "dur": 19,
+    "frames": 342
+  },
+  {
+    "id": "ch4flow",
+    "kind": "flow",
+    "chapter": "CH 4 · PROCESS FLOW",
+    "title": "Eight nests, five press stations",
+    "narration": "The flow runs from a kit magazine through chassis, axles, wheels, body and roof, then a check station and an output chute. Eight nests index one station per cycle. Each nest repeats position to its actuator, which is the same locating argument as the dowel-pin base plate — the fixture, not the machine, owns the position.",
+    "stations": [
+      "S0 KIT",
+      "S1 CHASSIS",
+      "S2 AXLES",
+      "S3 WHEELS",
+      "S4 BODY",
+      "S5 ROOF",
+      "S6 CHECK",
+      "S7 OUT"
+    ],
+    "index": 28,
+    "audioDur": 20.328005,
+    "start": 521,
+    "dur": 21.5,
+    "frames": 387
+  },
+  {
+    "id": "ch4station",
+    "kind": "steps8",
+    "chapter": "CH 4 · STATION DOCUMENTATION",
+    "title": "Eight steps, for one station",
+    "narration": "Each station is documented like a small fixture design of its own. Take the body station: the shell only seats on two asymmetric pins, the ram presses front then rear, and the nest floor backs the shell so the press force goes into the nest instead of the part. A reversed shell cannot seat, so the error is impossible rather than inspected.",
+    "stationRows": true,
+    "index": 29,
+    "audioDur": 20.328005,
+    "start": 542.5,
+    "dur": 21.5,
+    "frames": 387
+  },
+  {
+    "id": "ch4plc",
+    "kind": "plc",
+    "chapter": "CH 4 · CONTROL",
+    "title": "Sensors, outputs, and the fail-safe rule",
+    "narration": "Control is deliberately simple: a start input, an emergency stop, a home position, a part-present sensor at each station, and a pass sensor at the check. Every press needs its own part-present signal before it fires. If a part is missing, the line halts and lights the station — that is the difference between a jam and a broken machine.",
+    "inputs": [
+      [
+        "X0",
+        "start pushbutton"
+      ],
+      [
+        "X1",
+        "stop / e-stop"
+      ],
+      [
+        "X2",
+        "index home prox"
+      ],
+      [
+        "X3–X8",
+        "part present, S1…S6"
+      ],
+      [
+        "X9",
+        "check pass prox"
+      ],
+      [
+        "X10",
+        "jam reset"
+      ]
+    ],
+    "outputs": [
+      [
+        "Y0",
+        "index motor"
+      ],
+      [
+        "Y1–Y5",
+        "press solenoids"
+      ],
+      [
+        "Y6",
+        "pass gate"
+      ],
+      [
+        "Y7",
+        "reject gate"
+      ],
+      [
+        "Y8",
+        "light tower"
+      ]
+    ],
+    "index": 30,
+    "audioDur": 19.752018,
+    "start": 564,
+    "dur": 21,
+    "frames": 378
+  },
+  {
+    "id": "ch4train",
+    "kind": "bullets",
+    "chapter": "CH 4 · TRAINING VIDEO",
+    "title": "The video has to train the operator",
+    "narration": "The brief says a person should be able to support the process from the video alone. So the video is a task module, not a documentary: startup and what all-sensors-ok looks like, what a good press sounds like at each station, the pass and reject paths, a deliberate mis-seat that halts the line, and jam recovery using only the documented procedure.",
+    "items": [
+      [
+        "0:00",
+        "line at rest: what it makes, 12 s cycle"
+      ],
+      [
+        "0:15",
+        "startup: magazine, start sequence, sensor confirmation"
+      ],
+      [
+        "0:35",
+        "S2–S5 close-ups: what a good press looks and sounds like"
+      ],
+      [
+        "1:10",
+        "check station: pass path, reject bin, what gets logged"
+      ],
+      [
+        "1:30",
+        "deliberate mis-seat: the line halts instead of pressing"
+      ],
+      [
+        "1:50",
+        "jam recovery: e-stop, clear, reset, restart — and what never to do"
+      ]
+    ],
+    "index": 31,
+    "audioDur": 20.856009,
+    "start": 585,
+    "dur": 22,
+    "frames": 396
+  },
+  {
+    "id": "tidy5",
+    "kind": "tidy",
+    "chapter": "DIVISION 5 · TIDY",
+    "title": "Small parts are a hazard",
+    "narration": "Empty bags go to plastic recycling. Spare parts go in a labeled bag, inside the kit. The booklet goes back in its sleeve. Small parts on the floor are a choking hazard, so sweep and look.",
+    "debris": [
+      [
+        "bags and film",
+        "plastic recycling"
+      ],
+      [
+        "cardboard",
+        "cardboard bin"
+      ],
+      [
+        "spare parts",
+        "labeled bag, in kit"
+      ],
+      [
+        "failed photos",
+        "delete"
+      ]
+    ],
+    "checks": [
+      "Spares bagged",
+      "Booklet stored",
+      "Line off, e-stop on",
+      "Floor checked"
+    ],
+    "rule": "SMALL PARTS ON THE FLOOR ARE A CHOKING HAZARD",
+    "index": 32,
+    "audioDur": 11.784014,
+    "start": 607,
+    "dur": 13,
+    "frames": 234
+  },
+  {
+    "id": "samples",
+    "kind": "bullets",
+    "chapter": "OPERATING RULES",
+    "title": "The samples are on loan and irreplaceable",
+    "narration": "The briefing is blunt: treat every target sample as holy, secret, and made of sugar. They are on loan, they may be wrong, and there may be no replacement. So nothing clamps on a finished face without a soft pad, nothing is measured by flexing it, condition is logged before the first cut, and the fixture is set to the drawing rather than to a bad sample.",
+    "items": [
+      [
+        "ASSUME",
+        "unique, irreplaceable, possibly out of spec"
+      ],
+      [
+        "PAD",
+        "soft pads (tape or 1 mm HDPE) on every finished face"
+      ],
+      [
+        "LOG",
+        "photograph and record condition before the first cut"
+      ],
+      [
+        "TRUST",
+        "set the fixture to the drawing, never to a suspect sample"
+      ],
+      [
+        "IF MISSING",
+        "record it and proceed with coupons of the same stock"
+      ]
+    ],
+    "index": 33,
+    "audioDur": 20.376009,
+    "start": 620,
+    "dur": 21.5,
+    "frames": 387
+  },
+  {
+    "id": "submit",
+    "kind": "checklist",
+    "chapter": "SUBMISSION MAP",
+    "title": "Where each artefact goes",
+    "narration": "Every artefact has a named dropbox, which is how the work is graded. Development plans as PDF or PNG, fixture design packages as dimensioned views, videos as a YouTube URL. Challenge four splits into three separate submissions: the plan, the flow chart, and the step documentation.",
+    "items": [
+      "CH 1 · DP: Basic Shapes – Drill Operation",
+      "CH 1 · Fixture Design: Drill Operation",
+      "CH 1 · Video: Drill Operation – Acceptance Test",
+      "CH 2 · DP / Fixture Design / Video — Saw Operation",
+      "CH 3 · DP / Fixture Design / Video — Drill Flat Stock",
+      "CH 4 · DP: Assembly Operation – Lego Car",
+      "CH 4 · Process Flow Chart – Lego Car",
+      "CH 4 · Assembly Step Documentation – Lego Car",
+      "CH 4 · Video: Assembly process of a product"
+    ],
+    "index": 34,
+    "audioDur": 19.08,
+    "start": 641.5,
+    "dur": 20.5,
+    "frames": 369
+  },
+  {
+    "id": "tidy6",
+    "kind": "tidy",
+    "chapter": "DIVISION 6 · TIDY",
+    "title": "Leave the shop ready",
+    "narration": "At the end, the bench is empty, tools are on the board, clamps are open, and the machine is off. Loan samples go back in their box. One folder, one report, one video link. Then the shop is ready for the next team.",
+    "debris": [
+      [
+        "test parts",
+        "with the report"
+      ],
+      [
+        "used blocks, bushings",
+        "scrap + note"
+      ],
+      [
+        "printed sheets",
+        "paper bin"
+      ],
+      [
+        "duplicate exports",
+        "delete"
+      ]
+    ],
+    "checks": [
+      "Bench empty",
+      "Tools on board",
+      "Samples boxed",
+      "One folder, one link"
+    ],
+    "rule": "THE NEXT TEAM SHOULD NOT CLEAN UP AFTER YOU",
+    "index": 35,
+    "audioDur": 13.296009,
+    "start": 662,
+    "dur": 14.5,
+    "frames": 261
+  },
+  {
+    "id": "close",
+    "kind": "close",
+    "chapter": "SUMMARY",
+    "title": "Locate on the fixture, never on the operator",
+    "narration": "One platform, three modules, one automated line. Locate on the fixture, not on the operator. Support the part where the tool exits. Guide the tool so position is not a decision. Then measure ten parts and report the spread, because the best part proves nothing.",
+    "index": 36,
+    "audioDur": 16.08,
+    "start": 676.5,
+    "dur": 17.5,
+    "frames": 315
+  }
+]

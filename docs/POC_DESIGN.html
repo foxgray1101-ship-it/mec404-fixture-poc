@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>MEC 404 — Fixtures and Workflow · Proof of Concept, Challenges 1–4</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' class='x' fill='%231b1f24'/%3E%3Cpath d='M8 22V10h10M8 16h8' stroke='%23c4571c' stroke-width='2.5' fill='none'/%3E%3C/svg%3E" />
+<link rel="stylesheet" href="../assets/site.css" />
+</head>
+<body>
+<header class="bar">
+  <a class="brand" href="../index.html">MEC 404 · FIXTURES &amp; WORKFLOW</a>
+  <nav>
+    <a href="../index.html">Start</a>
+    <a href="./SIX-DIVISIONS.html">Six divisions</a>
+    <a href="./POC_DESIGN.html">Design</a>
+    <a href="./ACCEPTANCE_TEST.html">Test</a>
+    <a href="./ASSEMBLY_FLOW.html">Line</a>
+    <a href="../video/out/fixture-poc.mp4">Video</a>
+  </nav>
+</header>
+<main>
+<h1>MEC 404 — Fixtures and Workflow · Proof of Concept, Challenges 1–4</h1>
+<p><strong>Course:</strong> MEC 404 Fixtures and Workflow (Clover Park Technical College) <strong>Method:</strong> the eight-step method, applied to each challenge <strong>Deliverables per challenge:</strong> Development Plan · Fixture Design data package · narrated acceptance-test video</p>
+<p>This document is the <strong>Development Plan</strong> content for all four challenges, plus the reasoning that makes the fixture designs defensible. Measured numbers, measurement methods and the record sheet are in <a href="ACCEPTANCE_TEST.md"><code>ACCEPTANCE_TEST.md</code></a>. Challenge 4's line is in <a href="ASSEMBLY_FLOW.md"><code>ASSEMBLY_FLOW.md</code></a>. Parts list in <a href="../data/bom.csv"><code>../data/bom.csv</code></a>.</p>
+<h2>In plain words</h2>
+<ul>
+<li>A part must not move. If it moves, the hole lands somewhere new.</li>
+<li>So we hold it in a shaped seat. Then we clamp it where it cannot bend.</li>
+<li>We put something under the exit, so the tool does not tear the part.</li>
+<li>We let a hard guide find the spot, not the person.</li>
+<li>Then we measure ten parts, and we report the spread.</li>
+</ul>
+<hr />
+<h2>1. What was actually asked</h2>
+<table><thead><tr><th>#</th><th>Brief (verbatim targets)</th><th>Machine</th><th>The real difficulty</th></tr></thead><tbody>
+<tr><td>1</td><td>Drill <code>1"×3"</code> wood boards, <strong>17 × 59 mm actual</strong>, 305 mm (12") long</td><td>standard drill press</td><td>Soft, splintering material; the board is 59 mm wide and only 17 mm thick, so it wants to skate and to blow out on exit</td></tr>
+<tr><td>2</td><td><strong>Split 1–1/2" ABS pipe along its centreline</strong>, OD 1.9" / ID 1.5" / wall 0.2"</td><td>miter or circular saw</td><td>A round, slippery, thin-wall tube must not rotate while a blade rips it lengthwise</td></tr>
+<tr><td>3</td><td>Drill <strong>3"×3" (59 × 59 mm) flat stock, 1 mm thick</strong></td><td>standard drill press</td><td>1 mm sheet deforms under clamp load and tears out on exit; it cannot be held by its edges alone</td></tr>
+<tr><td>4</td><td><strong>Automated</strong> Lego-car assembly, input stage → output stage, "machine centred, no human interaction other than to initialize"</td><td>lab Lego kits + automation</td><td>Not a manual line: stations must sequence, sense, and refuse bad parts without a person</td></tr>
+</tbody></table>
+<p>Every challenge also requires the <strong>eight-step method documented step by step</strong>, which is what section 2 forces.</p>
+<h2>2. The eight steps, as used here</h2>
+<p>The briefings require "the 8-steps method" and point to a support document for its canonical names. The eight steps below are the structure used throughout this package; if the course's names differ, rename the rows — the <em>content</em> under each step is unchanged.</p>
+<table><thead><tr><th>#</th><th>Step</th><th>The question it answers</th><th>Artefact in this package</th></tr></thead><tbody>
+<tr><td>1</td><td><strong>Requirement</strong></td><td>What part, what operation, what tolerance, how many?</td><td>§3, per-challenge spec table</td></tr>
+<tr><td>2</td><td><strong>Locating scheme</strong></td><td>Which surfaces are the datum, and how many degrees of freedom are removed?</td><td>3-2-1 maps, §3</td></tr>
+<tr><td>3</td><td><strong>Clamping scheme</strong></td><td>Where do I push so the part cannot move <em>and</em> cannot distort?</td><td>clamp callouts, §3</td></tr>
+<tr><td>4</td><td><strong>Support &amp; rigidity</strong></td><td>What backs the part up against tool force?</td><td>backing blocks, cradle, support screws</td></tr>
+<tr><td>5</td><td><strong>Tool guidance</strong></td><td>How does the tool find the position instead of the operator?</td><td>bushings, kerf slot, end stops</td></tr>
+<tr><td>6</td><td><strong>Clearance, waste, safety</strong></td><td>Where do chips, dust and the offcut go; what can hurt someone?</td><td>open bottoms, dust port, offcut stand</td></tr>
+<tr><td>7</td><td><strong>Build &amp; first article</strong></td><td>What is the cheapest thing that proves the concept?</td><td>prototype scope, §5</td></tr>
+<tr><td>8</td><td><strong>Measure &amp; revise</strong></td><td>What number proves it worked, and what do I change if it did not?</td><td>ten-part run, <code>ACCEPTANCE_TEST.md</code></td></tr>
+</tbody></table>
+<h2>3. The platform idea</h2>
+<p>All three fixturing challenges use <strong>one base plate</strong> with swappable top tooling. That is how the course work compounds: the second and third challenge cost a module, not a fixture.</p>
+<p>``<code> module:  wood channel │ ABS cradle │ sheet &amp; backing pod ▼            ▼             ▼ ┌──────────────────────────────────────────────────────┐ │  BASE PLATE  300 × 200 × 12   M6 grid @ 50 mm        │ │  datum: 2 × Ø8 dowel pins · clamp: 2 × M6 thumbscrew │ └──────────────────────────────────────────────────────┘ </code>``</p>
+<p>Changeover target <strong>≤ 30 s</strong> without re-indenting the drill press (dowels locate the module; the spindle never has to be re-referenced between modules).</p>
+<h3>3.1 Challenge 1 — drilling 17 × 59 mm wood, 305 mm long</h3>
+<p><strong>Spec:</strong> 17 × 59 mm cross-section, 305 mm length, drilled through the 17 mm thickness, one hole located from the end face. Wood = soft, abrasive, splinter-prone.</p>
+<p><strong>Locating (3-2-1):</strong> the 59 mm width sits in a machined channel (2 faces = 2 DOF), the underside rests on the channel floor (1 DOF + rotation about the long axis), and the end face hits an adjustable stop (1 DOF). Remaining rotation is killed by channel side contact over 305 mm.</p>
+<p><strong>Clamping:</strong> a cam clamp pushes the board <strong>down and against the far channel wall</strong> at a point ~25 mm from the hole — never on top of the hole, which would crush the fibres and oval the hole.</p>
+<p><strong>Support:</strong> a <strong>sacrificial backing block</strong> (MDF or ply, 6 mm) under the exit face. This is the single most important part of the wood fixture: it converts a blow-out into a clean exit. Backing is consumable, replaced when the witness hole gets ragged.</p>
+<p><strong>Tool guidance:</strong> hardened bushing plate (Ø6, Ø8, Ø10 slip bushings) over the channel; bushing length ≥ 1.5 × drill Ø. The stop sets position, the bushing sets perpendicularity.</p>
+<p><strong>Waste/safety:</strong> channel open at the bottom, dust port to a shop vac, no gloves at the spindle, board fully supported so it cannot lift on retract.</p>
+<p><strong>Acceptance (proposed targets):</strong> hole position ±0.30 mm from the end stop; perpendicularity ≤ 0.5°; no splinter &gt; 1 mm on the exit face; cycle ≤ 30 s; spread over 10 parts ≤ 0.20 mm.</p>
+<h3>3.2 Challenge 2 — splitting 1.5" ABS pipe along the centreline</h3>
+<p><strong>Spec:</strong> OD 48.3 mm, ID 38.1 mm, wall 5.1 mm, split lengthwise into two equal halves.</p>
+<p><strong>Why this is the hard one:</strong> the part is round. Any fixture that only clamps across the top lets the tube rotate on the first tooth engagement, and the cut walks off centreline. The cut line must be established <strong>by the fixture</strong>, not by the operator's eye.</p>
+<p><strong>Locating:</strong> a <strong>half-round cradle</strong> machined to the pipe OD (48.3 mm + 0.1 clearance) holds the lower half; the pipe is pushed axially against an end stop. Rotation is removed by a <strong>kerf slot through the cradle's crown</strong>, which is the only place the blade can enter — so the cut plane is fixed. The cradle is the datum for the centreline.</p>
+<p><strong>Clamping:</strong> two over-centre clamps across the crown, either side of the blade path, pressing the pipe into the cradle. Clamp force must be <em>between</em> the supports, not over the slot, or the tube ovalses and pinches the blade.</p>
+<p><strong>Support:</strong> cradle supports 180° of the circumference; the <strong>offcut half</strong> is supported by a matching lower cradle segment so it cannot drop into the blade. A roller stand takes the far end of the 305 mm length.</p>
+<p><strong>Tool guidance:</strong> the kerf slot is 3 mm wide × 8 mm deep in an aluminium cradle insert; the saw's guide runs in it. The blade exits into a sacrificial HDPE block — melted plastic on a witness block is the signal that feed rate is too high, which matters for ABS.</p>
+<p><strong>Waste/safety:</strong> ABS swarf is stringy — vacuum port at the kerf exit; eye protection; blade guard never pinned up; offcut secured before the cut so it does not become a projectile.</p>
+<p><strong>Acceptance (proposed targets):</strong> split symmetry (both halves within ±0.5 mm of nominal 24.15 mm across the cut); straightness ≤ 1.0 mm over 305 mm; no melt smear or burr &gt; 0.5 mm; cycle ≤ 60 s; spread over 10 parts ≤ 0.50 mm.</p>
+<h3>3.3 Challenge 3 — drilling 59 × 59 × 1 mm flat stock</h3>
+<p><strong>Spec:</strong> 59 × 59 mm square, 1.0 mm thick, drilled through, hole pattern referenced to two edges.</p>
+<p><strong>Locating:</strong> two machined <strong>edge fences</strong> (X and Y) give 3 DOF; the sheet is pushed into the corner by a spring plunger so it registers the same way every time. No pins through the part — a 1 mm hole would be a clearance hole and would not locate.</p>
+<p><strong>Clamping:</strong> a <strong>transparent polycarbonate pressure plate</strong> with clearance holes for the bushings clamps <em>around</em> the hole, never on it. Clamp load is limited by the plate's own compliance — a 0.5 mm gap stop under each clamp screw prevents the operator from over-tightening and dishing the sheet.</p>
+<p><strong>Support:</strong> the sheet sits on a <strong>sacrificial 6 mm MDF backing</strong> with a fresh area under each hole position. This does three jobs: stops tear-out, stops the sheet from dishing, and gives the drill a witness hole to exit into. Backing is indexed so it can be rotated to a fresh patch (4 positions).</p>
+<p><strong>Tool guidance:</strong> drill bushing plate (Ø4, Ø6, Ø8) fixed to the pressure plate, so the hole pattern is set by the plate, not by marking out. Bushing length ≥ 1.5 × Ø, and a <strong>spindle-depth stop</strong> so the drill breaks through by 0.5 mm only — a 1 mm sheet does not tolerate 3 mm of breakthrough.</p>
+<p><strong>Waste/safety:</strong> the sheet is 1 mm — edges are sharp; deburr block at the same height as the fixture so the part is deburred without re-chucking. Vacuum at the bushing.</p>
+<p><strong>Acceptance (proposed targets):</strong> hole position ±0.20 mm from the fences; go/no-go plug gauge; <strong>no tear-out</strong> on the exit face; flatness ≤ 0.3 mm after drilling; cycle ≤ 20 s; spread ≤ 0.15 mm.</p>
+<h3>3.4 Challenge 4 — automated Lego-car assembly</h3>
+<p>The brief is explicit that this is <strong>machine-centred, with no human interaction beyond initialization</strong> — so it is not seven manual stations. Full detail in <a href="ASSEMBLY_FLOW.md"><code>ASSEMBLY_FLOW.md</code></a>; the shape is:</p>
+<ul>
+<li><strong>Stations:</strong> input magazine → chassis nest → axle press → wheel press → body nest → roof press →</li>
+</ul>
+<p>  check → output chute. Each station has an actuator, a sensor and a defined fail state.</p>
+<ul>
+<li><strong>Transport:</strong> indexing conveyor (or a rotary table) advances one car per cycle; the nest is the</li>
+</ul>
+<p>  fixture and repeats position to the actuator, exactly like the base plate in §3.</p>
+<ul>
+<li><strong>Cycle:</strong> 12 s nominal → 5 cars/min; takt set by the slowest station (body press).</li>
+<li><strong>Error-proofing by geometry, not inspection:</strong> the body shell only seats on a 2-pin nest; the</li>
+</ul>
+<p>  roof plate only drops into a recess. A reversed part physically stops the press.</p>
+<ul>
+<li><strong>Sensing:</strong> a photoelectric at each nest confirms "part present" before the actuator fires; a</li>
+</ul>
+<p>  missing part halts the cycle and lights the station — that is the only human interaction.</p>
+<ul>
+<li><strong>Video is a training video</strong> for the operator who initializes and supports the line: startup,</li>
+</ul>
+<p>  what each light means, how to clear a jam, what never to reach into.</p>
+<p><strong>Acceptance (proposed targets):</strong> 20 consecutive cars with zero manual interventions after start-up; cycle ≤ 12 s; first-pass yield ≥ 95% (check station reject &lt; 1 in 20); jam recovery ≤ 60 s using only the documented procedure.</p>
+<h2>4. Sample handling (from the briefings)</h2>
+<p>The parts are <strong>on loan, unique, possibly wrong, and irreplaceable</strong> — the briefing's own words are "treat all product/target samples like they were holy / secret / made of sugar". Operating rules for this package:</p>
+<p>1. Nothing is ever clamped on a finished/visible face; jaws and clamps get soft pads (masking tape or 1 mm HDPE). 2. No measurement is made by flexing the sample. Fixtures are set from the <strong>fixture</strong>, then checked against the sample. 3. Each sample is photographed on receipt, and its condition logged before the first cut. 4. If a sample is already wrong (short, twisted, oval), that is recorded and the fixture is set to the <strong>drawing</strong>, not to the bad part — otherwise one bad sample propagates.</p>
+<h2>5. Prototype scope (what "build it" means for a PoC)</h2>
+<table><thead><tr><th>Item</th><th>Build level</th><th>Why that is enough</th></tr></thead><tbody>
+<tr><td>Base plate</td><td>drilled and tapped 6061, or 18 mm MDF with a steel wear plate</td><td>Proves changeover and datum repeatability</td></tr>
+<tr><td>Wood channel</td><td>3 pieces of 18 mm MDF, glued and screwed, faced with tape</td><td>Proves anti-rotation + backing-block logic</td></tr>
+<tr><td>ABS cradle</td><td>3D printed half-round insert (PLA), or a routed wooden block with a half-round groove</td><td>Proves the kerf-slot centreline argument</td></tr>
+<tr><td>Sheet pod</td><td>6 mm MDF backing + polycarbonate pressure plate</td><td>Proves tear-out and dishing control</td></tr>
+<tr><td>Lego line</td><td>lab conveyor/rotary index + Lego-built station mechanisms, servo/pneumatic presses</td><td>Proves the automated sequence and jam handling</td></tr>
+</tbody></table>
+<h2>6. Submission map</h2>
+<table><thead><tr><th>Challenge</th><th>Canvas dropbox</th><th>What goes in it</th></tr></thead><tbody>
+<tr><td>1</td><td>DP: Basic Shapes – Drill Operation</td><td>this document, §2–§3.1 + BOM + fixture captures</td></tr>
+<tr><td>1</td><td>Fixture Design: Drill Operation</td><td>dimensioned views of channel, bushing plate, stop, backing</td></tr>
+<tr><td>1</td><td>Video: Drill Operation – Acceptance Test</td><td><code>video/out/fixture-poc.mp4</code> chapters 1–3, re-shot with real parts</td></tr>
+<tr><td>2</td><td>DP / Fixture Design / Video — Saw Operation</td><td>§3.2 + cradle drawings; video chapters 1–2, 4</td></tr>
+<tr><td>3</td><td>DP / Fixture Design / Video — Drill Flat Stock</td><td>§3.3 + sheet pod drawings; video chapters 1–2, 5</td></tr>
+<tr><td>4</td><td>DP: Assembly Operation – Lego Car</td><td>§3.4 + <code>ASSEMBLY_FLOW.md</code></td></tr>
+<tr><td>4</td><td>Process Flow Chart – Lego Car</td><td><code>ASSEMBLY_FLOW.md</code> §1</td></tr>
+<tr><td>4</td><td>Assembly Step Documentation – Lego Car</td><td><code>ASSEMBLY_FLOW.md</code> §2–§3 (eight steps per station)</td></tr>
+<tr><td>4</td><td>Video: Assembly process of a product</td><td>training-video script, <code>ASSEMBLY_FLOW.md</code> §6</td></tr>
+</tbody></table>
+<h2>7. Risks</h2>
+<table><thead><tr><th>Risk</th><th>Effect</th><th>Mitigation</th></tr></thead><tbody>
+<tr><td>Wood splinter on exit</td><td>Fails the visual criterion</td><td>Sacrificial backing block, replaced every 10 parts</td></tr>
+<tr><td>Board skates during spotting</td><td>Hole off position</td><td>Bushing + channel walls; never spot-drill by eye</td></tr>
+<tr><td>ABS tube rotates at blade entry</td><td>Cut walks off centreline</td><td>Kerf slot in the cradle crown is the only blade path</td></tr>
+<tr><td>ABS melts at high feed</td><td>Smear, dimensional loss</td><td>Witness block; feed in two passes, let the blade do the work</td></tr>
+<tr><td>1 mm sheet dishes under clamp</td><td>Flatness fail</td><td>Pressure plate with 0.5 mm gap stops; clamp around, not on, the hole</td></tr>
+<tr><td>Tear-out under 1 mm sheet</td><td>Reject</td><td>Fresh MDF backing patch per hole block</td></tr>
+<tr><td>Lego part mis-orientation</td><td>Jam or scrap</td><td>2-pin / recess nests: wrong part cannot seat</td></tr>
+<tr><td>Automation jam needs a person</td><td>Fails "no human interaction"</td><td>Documented jam-recovery procedure; missing-part sensor halts instead of pressing</td></tr>
+</tbody></table>
+<h2>8. Debris and tidiness, per challenge</h2>
+<p>Nothing in the briefings says where chips or offcuts go. These are practical rules that fit the work.</p>
+<table><thead><tr><th>Challenge</th><th>Debris</th><th>Where it goes</th><th>Tidy before you leave</th></tr></thead><tbody>
+<tr><td>1 wood</td><td>chips, MDF dust, used backing blocks</td><td>vacuum at the channel; blocks to scrap</td><td>channel brushed, block turned to a fresh face, clamp open</td></tr>
+<tr><td>2 ABS</td><td>plastic strings, melt smear, offcut halves</td><td>vacuum at the kerf; witness block swapped, not scraped</td><td>cradle slot clean, guard down, halves labeled in a tray</td></tr>
+<tr><td>3 sheet</td><td>razor-sharp slivers, deburr cloth, MDF patches</td><td>slivers and cloth in a labeled sharps cup</td><td>sheet flat in a folder, plate on its hook, floor checked with a torch</td></tr>
+<tr><td>4 line</td><td>bags, film, cardboard, spare small parts</td><td>bags to recycling; spares in a labeled bag in the kit</td><td>line powered down, e-stop pressed, nests empty, floor checked</td></tr>
+</tbody></table>
+<p><strong>The one safety rule that is in the source:</strong> the LEGO booklet prints a small-parts warning. Loose parts on the floor are a choking hazard, so the floor gets checked before anyone leaves.</p>
+<h2>9. Honest limits</h2>
+<ul>
+<li><strong>The eight-step names are an instantiation.</strong> The briefing points to a support document for the</li>
+</ul>
+<p>  canonical wording; this package keeps the structure and would be renamed in one pass.</p>
+<ul>
+<li><strong>Tolerances are proposed</strong>, not given by the briefing. They are set tight enough to be meaningful</li>
+</ul>
+<p>  and loose enough to hit with a drill press and hand tools.</p>
+<ul>
+<li><strong>The rubric was not readable</strong> in the provided PDFs (it is a linked/image page), so grading</li>
+</ul>
+<p>  emphasis is inferred from the submission list.</p>
+<ul>
+<li><strong>The video is a rendered animation of this concept</strong>, not footage of a built fixture. It is</li>
+</ul>
+<p>  structured like the required acceptance-test walkthrough so it can be re-shot with real parts.</p>
+<ul>
+<li>The second photo from the earlier message (<code>IMG_0973.JPG</code>) was unreadable at every rotation; these</li>
+</ul>
+<p>  PDFs supersede it with the real dimensions.</p>
+<h2>10. Plain words</h2>
+<table><thead><tr><th>Term</th><th>Plain meaning</th></tr></thead><tbody>
+<tr><td>Development Plan</td><td>the written plan of what, how, when, and how you will know it worked</td></tr>
+<tr><td>Framework / 8 steps</td><td>the outline the plan follows, so nothing is skipped</td></tr>
+<tr><td>IPO</td><td>input, process, output — what goes in, what happens, what comes out</td></tr>
+<tr><td>System map</td><td>a drawing of what connects to what</td></tr>
+<tr><td>Tag table</td><td>names for every sensor, valve, and wire</td></tr>
+<tr><td>HMI</td><td>the screen a person uses to run the machine</td></tr>
+<tr><td>Currencies</td><td>the numbers we measure, like time per part</td></tr>
+<tr><td>Acceptance test</td><td>the fixed test that proves the work meets the plan</td></tr>
+<tr><td>Bushing</td><td>a hard guide that makes the drill land in the same spot</td></tr>
+<tr><td>Kerf slot</td><td>the groove the saw blade must follow</td></tr>
+</tbody></table>
+</main>
+<footer class="foot">
+  Original work · MIT © David Sitthideth · built from the MEC 404 challenge briefings and the BAS-META development plan
+</footer>
+</body>
+</html>

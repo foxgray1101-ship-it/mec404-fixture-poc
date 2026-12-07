@@ -1,0 +1,117 @@
+MEC 404: Fixtures and Workflow
+Skill: Challenge Briefing 4
+
+=== PAGE ===
+
+Project management: the five phases
+A moment outside the challenge scenario
+These five phases describe how we manage our work.
+1235
+InitiationPlanningExecutionClosing
+Understand theDecide how to do theCarry out the planReview results and
+challengeworklearning
+Today’s briefingDevelopment planWork and evidenceIndividual synthesis
+4 Monitoring and controlling
+Check progress, receive feedback, adjust the plan.
+Four sprint check-ins, every other week
+
+=== PAGE ===
+
+Background:
+• A toy company has asked you to assemble their newest product. The product is a
+toy car made up of 8 separate sub-assemblies:
+• Front clip (2 components)
+• Rear clip (2 components)
+• Steering column
+• 4 wheels
+• Windshield support
+• Windshield
+• Cooler trunk
+• Main car body
+• The designers at the toy company assumes that the car easily be assembled from
+the parts without any special tools or fixtures.
+Think before doing ANYTHING!!!! Plan before you do ANYTHING!!
+
+=== PAGE ===
+
+Challenge 4:
+• Utilizing the Lego Car kits in the Mechatronics lab - Create an automated assembly
+process from input stage to output stage
+• (Process: An automated process, machine centered, with no human interaction other than to
+initialize the process.)
+• Should include all steps of assembly, locating, fixtures, constraining, operation, etc. for the toy car.
+• Create the flow and communicate your solution in a visually comprehensive way
+(sketches, CAD model captures, physical prototypes in materials like card board,
+renderings, etc. your choice).
+• Include a flowchart describing your assembly process.
+• Record a narrated demo where you “walk” the operator that will be making the car
+through each of your assembly operations as a training video for each process. The
+intention is that a person should be able to support your process from just watching the
+video.
+• Upload youtube URL to Canvas “Challenge 4 Video: Assembly process of a product”
+
+=== PAGE ===
+
+Challenge 4 Instructions:
+• Utilizing the 8-steps method, design the flow and fixturing for an assembly
+operation of a Lego Car kit:
+• Task 1: Create a Development Plan
+• Task 2: Determine and document each process step of the assembly
+• Process Flow Chart
+• Each assembly step in the sequence, 8-Step method for each assembly step in the sequence
+• Task 3: Build proof-of-concept of fixture(s) for the assembly process
+• Task 4: Verify the flow/operation/process and capture a narrated demonstration of
+your process flow on video
+• Do not hesitate to reach out to the instructor with any and all questions,
+comments, thoughts, concerns.
+
+=== PAGE ===
+
+Submissions: Challenge 4
+• Challenge 4:
+• Create a Development Plan containing all relevant information.
+• Upload in PDF or PNG format to “Challenge 4 DP: Assembly Operation – Lego Car”
+• Create the process sequence and the individual steps of the sequence.
+• Upload Process Flow Chart laying out the assembly order in PDF or PNG format to “Challenge 4 Assembly
+Operation: Process Flow Chart – Lego Car”
+• Create each assembly step according to the 8-Step Method.
+• Upload appropriate “step documentation” for each assembly step in PDF or PNG format to “Challenge 4
+Assembly Operation: Assembly Step Documentation – Lego Car”
+• Build proof of concept and record a narrated demo where you “walk” the operator that will
+be making the car through each of your assembly operations as a training video for each
+process. The intention is that a person should be able to support your process from just
+watching the video.
+• Upload youtube URL to Canvas “Challenge 4 Video: Assembly process of a product”
+
+=== PAGE ===
+
+Additional Information:
+• The designers of the toy company are no experts on manufacturing
+processes and they know it. They are open to small design changes as
+long as the function and overall design of the toy does not get
+altered. You are encouraged to modify the design of the parts as long
+as you provide a justification in your documentation of the lab.
+• Do not hesitate to reach out to the instructor with any and all
+questions, comments, thoughts, concerns, etc.
+
+=== PAGE ===
+
+Additional Information:
+• Treat all product/target samples like they were holy/secret/made of
+sugar
+• They are on LOAN
+• You will likely never be able to get any more
+• They might be “wrong”
+• You might not get them at all
+
+=== PAGE ===
+
+Additional Information:
+
+=== PAGE ===
+
+Challenge support documentation:
+
+=== PAGE ===
+
+Rubric:
