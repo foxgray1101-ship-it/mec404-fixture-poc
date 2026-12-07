@@ -1,0 +1,101 @@
+[
+  {
+    "id": "title",
+    "min": 6,
+    "narration": "This is how we make things. Come and see.",
+    "index": 0,
+    "start": 0,
+    "dur": 6.5,
+    "frames": 117
+  },
+  {
+    "id": "plan",
+    "min": 7,
+    "narration": "First, we make a plan. We look. We draw. We talk about it.",
+    "index": 1,
+    "start": 6.5,
+    "dur": 10.5,
+    "frames": 189
+  },
+  {
+    "id": "wood",
+    "min": 7,
+    "narration": "Then we hold the wood. It cannot move. Not even a little.",
+    "index": 2,
+    "start": 17,
+    "dur": 8.5,
+    "frames": 153
+  },
+  {
+    "id": "drill",
+    "min": 7,
+    "narration": "The drill goes down. Slow and straight. Little bits fall in the bin.",
+    "index": 3,
+    "start": 25.5,
+    "dur": 9.5,
+    "frames": 171
+  },
+  {
+    "id": "pipe",
+    "min": 7,
+    "narration": "Now the pipe. We want two halves. The holder keeps it still.",
+    "index": 4,
+    "start": 35,
+    "dur": 9,
+    "frames": 162
+  },
+  {
+    "id": "sheet",
+    "min": 7,
+    "narration": "This sheet is very thin. We put a soft board under it. No rips.",
+    "index": 5,
+    "start": 44,
+    "dur": 9.5,
+    "frames": 171
+  },
+  {
+    "id": "line",
+    "min": 7,
+    "narration": "Now the toy cars. The line moves them. Click, click, click.",
+    "index": 6,
+    "start": 53.5,
+    "dur": 9.5,
+    "frames": 171
+  },
+  {
+    "id": "ten",
+    "min": 7,
+    "narration": "One part can be lucky. Ten parts show the truth.",
+    "index": 7,
+    "start": 63,
+    "dur": 7.5,
+    "frames": 135
+  },
+  {
+    "id": "mess",
+    "min": 7,
+    "narration": "Little bits make a mess. We put them in a bin. Not on the floor.",
+    "index": 8,
+    "start": 70.5,
+    "dur": 9,
+    "frames": 162
+  },
+  {
+    "id": "tidy",
+    "min": 7,
+    "narration": "Then we clean the table. Nice and neat. For the next kid.",
+    "index": 9,
+    "start": 79.5,
+    "dur": 8.5,
+    "frames": 153
+  },
+  {
+    "id": "done",
+    "min": 7,
+    "narration": "Tools away. Hands clean. All done. Bye bye!",
+    "index": 10,
+    "start": 88,
+    "dur": 9,
+    "frames": 162
+  }
+]

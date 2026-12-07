@@ -1,0 +1,20 @@
+{
+  "fps": 18,
+  "width": 1280,
+  "height": 720,
+  "voice": "en-US-AnaNeural",
+  "rate": "-12%",
+  "scenes": [
+    { "id": "title", "min": 6, "narration": "This is how we make things. Come and see." },
+    { "id": "plan", "min": 7, "narration": "First, we make a plan. We look. We draw. We talk about it." },
+    { "id": "wood", "min": 7, "narration": "Then we hold the wood. It cannot move. Not even a little." },
+    { "id": "drill", "min": 7, "narration": "The drill goes down. Slow and straight. Little bits fall in the bin." },
+    { "id": "pipe", "min": 7, "narration": "Now the pipe. We want two halves. The holder keeps it still." },
+    { "id": "sheet", "min": 7, "narration": "This sheet is very thin. We put a soft board under it. No rips." },
+    { "id": "line", "min": 7, "narration": "Now the toy cars. The line moves them. Click, click, click." },
+    { "id": "ten", "min": 7, "narration": "One part can be lucky. Ten parts show the truth." },
+    { "id": "mess", "min": 7, "narration": "Little bits make a mess. We put them in a bin. Not on the floor." },
+    { "id": "tidy", "min": 7, "narration": "Then we clean the table. Nice and neat. For the next kid." },
+    { "id": "done", "min": 7, "narration": "Tools away. Hands clean. All done. Bye bye!" }
+  ]
+}
