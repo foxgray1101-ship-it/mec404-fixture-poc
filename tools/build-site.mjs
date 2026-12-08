@@ -197,8 +197,8 @@ const index = `<section class="hero">
 
 <div class="tip" style="border-left:4px solid var(--accent)">
   <b>Two versions of the same project.</b>
-  This is the full one. For young builders there is a
-  <a href="./kids/index.html">kid version</a> — 2 minutes, brick figures, short words.
+  This is the full one. There are also
+  <a href="./ages/index.html">five age levels</a> — 5, 10, 12, 15 and 18 — same project, different depth.
 </div>
 
 <h2>The film</h2>
@@ -211,7 +211,8 @@ const index = `<section class="hero">
 
 <h2>Documents</h2>
 <div class="grid">
-  <a class="card" href="./kids/index.html"><b>KID VERSION</b><span>2-minute film with brick figures, and six big ideas. Written for a five-year-old.</span></a>
+  <a class="card" href="./ages/index.html"><b>FIVE LEVELS</b><span>The same project told for ages 5, 10, 12, 15 and 18 — five films, one spine.</span></a>
+  <a class="card" href="./kids/index.html"><b>AGE 5</b><span>1:37. Brick figures, six big ideas, very short sentences.</span></a>
   <a class="card" href="./docs/SIX-DIVISIONS.html"><b>SIX DIVISIONS</b><span>Plain words. Six parts, each with workflow, debris plan, and tidiness check.</span></a>
   <a class="card" href="./docs/POC_DESIGN.html"><b>DESIGN</b><span>The development plan: eight steps, locating, clamping, support, guidance, debris.</span></a>
   <a class="card" href="./docs/ACCEPTANCE_TEST.html"><b>ACCEPTANCE TEST</b><span>Ten parts. What to measure, with what, and what counts as pass.</span></a>

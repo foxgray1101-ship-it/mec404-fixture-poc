@@ -1,0 +1,93 @@
+[
+  {
+    "index": 0,
+    "id": "t",
+    "start": 0,
+    "dur": 9,
+    "frames": 162
+  },
+  {
+    "index": 1,
+    "id": "why",
+    "start": 9,
+    "dur": 10,
+    "frames": 180
+  },
+  {
+    "index": 2,
+    "id": "plate",
+    "start": 19,
+    "dur": 10.5,
+    "frames": 189
+  },
+  {
+    "index": 3,
+    "id": "wood",
+    "start": 29.5,
+    "dur": 10,
+    "frames": 180
+  },
+  {
+    "index": 4,
+    "id": "drill",
+    "start": 39.5,
+    "dur": 10.5,
+    "frames": 189
+  },
+  {
+    "index": 5,
+    "id": "tear",
+    "start": 50,
+    "dur": 11.5,
+    "frames": 207
+  },
+  {
+    "index": 6,
+    "id": "tube",
+    "start": 61.5,
+    "dur": 10,
+    "frames": 180
+  },
+  {
+    "index": 7,
+    "id": "slot",
+    "start": 71.5,
+    "dur": 12,
+    "frames": 216
+  },
+  {
+    "index": 8,
+    "id": "sheet",
+    "start": 83.5,
+    "dur": 12.5,
+    "frames": 225
+  },
+  {
+    "index": 9,
+    "id": "line",
+    "start": 96,
+    "dur": 11.5,
+    "frames": 207
+  },
+  {
+    "index": 10,
+    "id": "ten",
+    "start": 107.5,
+    "dur": 8.5,
+    "frames": 153
+  },
+  {
+    "index": 11,
+    "id": "tidy",
+    "start": 116,
+    "dur": 11.5,
+    "frames": 207
+  },
+  {
+    "index": 12,
+    "id": "end",
+    "start": 127.5,
+    "dur": 9.5,
+    "frames": 171
+  }
+]

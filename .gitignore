@@ -3,6 +3,8 @@ video/frames/
 video/tmp/
 kids/frames/
 kids/tmp/
+ages/frames/
+ages/tmp/
 tools/node_modules/
 *.log
 .DS_Store

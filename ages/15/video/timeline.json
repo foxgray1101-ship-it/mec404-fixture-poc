@@ -1,0 +1,93 @@
+[
+  {
+    "index": 0,
+    "id": "t",
+    "start": 0,
+    "dur": 13.5,
+    "frames": 243
+  },
+  {
+    "index": 1,
+    "id": "four",
+    "start": 13.5,
+    "dur": 12.5,
+    "frames": 225
+  },
+  {
+    "index": 2,
+    "id": "datum",
+    "start": 26,
+    "dur": 13.5,
+    "frames": 243
+  },
+  {
+    "index": 3,
+    "id": "321",
+    "start": 39.5,
+    "dur": 15,
+    "frames": 270
+  },
+  {
+    "index": 4,
+    "id": "jobs",
+    "start": 54.5,
+    "dur": 15,
+    "frames": 270
+  },
+  {
+    "index": 5,
+    "id": "wood",
+    "start": 69.5,
+    "dur": 16,
+    "frames": 288
+  },
+  {
+    "index": 6,
+    "id": "tear",
+    "start": 85.5,
+    "dur": 15,
+    "frames": 270
+  },
+  {
+    "index": 7,
+    "id": "pipe",
+    "start": 100.5,
+    "dur": 18.5,
+    "frames": 333
+  },
+  {
+    "index": 8,
+    "id": "sheet",
+    "start": 119,
+    "dur": 19,
+    "frames": 342
+  },
+  {
+    "index": 9,
+    "id": "line",
+    "start": 138,
+    "dur": 18.5,
+    "frames": 333
+  },
+  {
+    "index": 10,
+    "id": "chart",
+    "start": 156.5,
+    "dur": 14.5,
+    "frames": 261
+  },
+  {
+    "index": 11,
+    "id": "accept",
+    "start": 171,
+    "dur": 12,
+    "frames": 216
+  },
+  {
+    "index": 12,
+    "id": "end",
+    "start": 183,
+    "dur": 14,
+    "frames": 252
+  }
+]

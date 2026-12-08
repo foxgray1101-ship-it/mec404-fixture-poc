@@ -1,0 +1,93 @@
+[
+  {
+    "index": 0,
+    "id": "t",
+    "start": 0,
+    "dur": 15.5,
+    "frames": 279
+  },
+  {
+    "index": 1,
+    "id": "method",
+    "start": 15.5,
+    "dur": 18,
+    "frames": 324
+  },
+  {
+    "index": 2,
+    "id": "datum",
+    "start": 33.5,
+    "dur": 20,
+    "frames": 360
+  },
+  {
+    "index": 3,
+    "id": "repeat",
+    "start": 53.5,
+    "dur": 19,
+    "frames": 342
+  },
+  {
+    "index": 4,
+    "id": "clamp",
+    "start": 72.5,
+    "dur": 20,
+    "frames": 360
+  },
+  {
+    "index": 5,
+    "id": "jobs",
+    "start": 92.5,
+    "dur": 18.5,
+    "frames": 333
+  },
+  {
+    "index": 6,
+    "id": "pipe",
+    "start": 111,
+    "dur": 22,
+    "frames": 396
+  },
+  {
+    "index": 7,
+    "id": "sheet",
+    "start": 133,
+    "dur": 19.5,
+    "frames": 351
+  },
+  {
+    "index": 8,
+    "id": "line",
+    "start": 152.5,
+    "dur": 24.5,
+    "frames": 441
+  },
+  {
+    "index": 9,
+    "id": "plc",
+    "start": 177,
+    "dur": 17.5,
+    "frames": 315
+  },
+  {
+    "index": 10,
+    "id": "chart",
+    "start": 194.5,
+    "dur": 14,
+    "frames": 252
+  },
+  {
+    "index": 11,
+    "id": "docs",
+    "start": 208.5,
+    "dur": 18,
+    "frames": 324
+  },
+  {
+    "index": 12,
+    "id": "end",
+    "start": 226.5,
+    "dur": 17,
+    "frames": 306
+  }
+]
